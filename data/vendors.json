@@ -12200,6 +12200,401 @@
   ]
  },
  {
+  "id": "fathom",
+  "kind": "app",
+  "name": "Fathom",
+  "company": "Fathom Video Inc.",
+  "checked": "2026-12-27",
+  "page": "https://diasso.dev/providers/fathom.html",
+  "summary": {
+   "training": "Yes, de-identified, unless you opt out. Outside AI vendors: no",
+   "retention": "Kept until deleted; timed delete on Enterprise only",
+   "zero_data_retention": "Not published",
+   "region": "Stored in the US"
+  },
+  "facts": [
+   {
+    "topic": "Training on API data",
+    "text": "All plans: yes, on de-identified data, unless you opt out. The Terms say Fathom “may use and create de-identified data generated from your User Content to train, customize or improve our in-house artificial intelligence models”. The Privacy Policy says the same and names no plan that is left out. The help center can be misread here. Asked if it trains on customer data, it starts with “No!”, but that answer is about outside AI companies. The next sentence says Fathom uses de-identified customer data to improve its own models. Outside AI companies, all plans: Anthropic, OpenAI and Google may not use Fathom users' data to train their models. Free and Premium: each person opts out alone. Team plans: an organization can opt out every user at once. No page says whether the opt-out reaches data already used.",
+    "sources": [
+     {
+      "title": "Fathom: Terms of Service (updated March 4, 2026)",
+      "url": "https://www.fathom.ai/terms"
+     },
+     {
+      "title": "Fathom: Privacy Policy (updated August 16, 2026)",
+      "url": "https://www.fathom.ai/privacy"
+     },
+     {
+      "title": "Fathom Help Center: Is Fathom secure? (edited September 8, 2025)",
+      "url": "https://help.fathom.video/en/articles/296512"
+     }
+    ]
+   },
+   {
+    "topic": "Default retention",
+    "text": "Free and Premium: Fathom says it will “store all of your recordings indefinitely (or until you manually delete them).” Team and Business: no automatic delete. Enterprise: recordings can be deleted after a set period, with one rule for the whole team. Once it's active, older recordings go too. Deleting a recording: it can't be recovered. Other people may still have their own recording or a copy. Deleting an account: Fathom's pages give different numbers. The Privacy Policy says it aims for 30 days and doesn't guarantee it. The Terms say copies may stay in backups “for up to 30 days”. The help center says backups are cleared after 7 more days. If you stop using Fathom without deleting the account, your data stays. Voiceprints: only for people who turn that feature on in the iPhone app. Fathom deletes them within a year of the account closing or the last use, or sooner.",
+    "sources": [
+     {
+      "title": "Fathom Help Center: How many recordings can I have? (edited May 21, 2025)",
+      "url": "https://help.fathom.video/en/articles/296448"
+     },
+     {
+      "title": "Fathom Help Center: Retention policies (edited August 7, 2026)",
+      "url": "https://help.fathom.video/en/articles/6057089"
+     },
+     {
+      "title": "Fathom Help Center: How to delete a recording (edited December 4, 2026)",
+      "url": "https://help.fathom.video/en/articles/7975169"
+     },
+     {
+      "title": "Fathom: Privacy Policy (updated August 16, 2026)",
+      "url": "https://www.fathom.ai/privacy"
+     },
+     {
+      "title": "Fathom: Terms of Service (updated March 4, 2026)",
+      "url": "https://www.fathom.ai/terms"
+     },
+     {
+      "title": "Fathom Help Center: Is Fathom secure? (edited September 8, 2025)",
+      "url": "https://help.fathom.video/en/articles/296512"
+     },
+     {
+      "title": "Fathom: Biometric information consent (voiceprints)",
+      "url": "https://www.fathom.ai/biometric-consent"
+     }
+    ]
+   },
+   {
+    "topic": "Zero data retention",
+    "text": "All plans: not published. We found no zero-retention option in Fathom's terms, help center or pricing, and nothing on how long Anthropic, OpenAI or Google keep the text Fathom sends them.",
+    "sources": [
+     {
+      "title": "Fathom: Privacy Policy (updated August 16, 2026)",
+      "url": "https://www.fathom.ai/privacy"
+     },
+     {
+      "title": "Fathom Help Center: Is Fathom secure? (edited September 8, 2025)",
+      "url": "https://help.fathom.video/en/articles/296512"
+     },
+     {
+      "title": "Fathom: Pricing",
+      "url": "https://www.fathom.ai/pricing"
+     }
+    ]
+   },
+   {
+    "topic": "How to get it",
+    "text": "Training opt-out, Free and Premium: in My Settings, one person at a time. Training opt-out, team plans: in Organization Settings, for all users on the account. Automatic delete, Enterprise: it “isn't self-serve yet”. Email help@fathom.video and ask for a retention period. You can't set different periods for internal and external meetings.",
+    "sources": [
+     {
+      "title": "Fathom Help Center: Is Fathom secure? (edited September 8, 2025)",
+      "url": "https://help.fathom.video/en/articles/296512"
+     },
+     {
+      "title": "Fathom Help Center: Retention policies (edited August 7, 2026)",
+      "url": "https://help.fathom.video/en/articles/6057089"
+     }
+    ]
+   },
+   {
+    "topic": "Where data is processed",
+    "text": "All plans: stored in the United States. The help center says: “All Fathom data is stored in the United States.” No other storage region is offered. Storage and use aren't the same thing, though. The Privacy Policy says data may be moved from the US to other countries for storage and processing. The BAA allows the use of health information outside the US too.",
+    "sources": [
+     {
+      "title": "Fathom Help Center: Is Fathom secure? (edited September 8, 2025)",
+      "url": "https://help.fathom.video/en/articles/296512"
+     },
+     {
+      "title": "Fathom: Privacy Policy (updated August 16, 2026)",
+      "url": "https://www.fathom.ai/privacy"
+     },
+     {
+      "title": "Fathom: Business Associate Agreement (updated September 9, 2026)",
+      "url": "https://www.fathom.ai/baa"
+     }
+    ]
+   },
+   {
+    "topic": "Subprocessor list",
+    "text": "The list is on Fathom's Trust Center (trust.fathom.video), which didn't load as readable text for us. The help center names three AI providers: Anthropic, OpenAI and Google. Under the DPA, Fathom gives written notice of a new subprocessor at least 10 business days ahead.",
+    "sources": [
+     {
+      "title": "Fathom: Data Processing Agreement (updated May 5, 2026)",
+      "url": "https://www.fathom.ai/dpa"
+     },
+     {
+      "title": "Fathom Help Center: Is Fathom secure? (edited September 8, 2025)",
+      "url": "https://help.fathom.video/en/articles/296512"
+     },
+     {
+      "title": "Fathom: Terms of Service (updated March 4, 2026)",
+      "url": "https://www.fathom.ai/terms"
+     }
+    ]
+   },
+   {
+    "topic": "DPA",
+    "text": "All plans: yes, when the law requires one. The Terms say that if you need a data processing agreement, Fathom's “is hereby incorporated by reference.” The DPA says both sides are deemed to have signed it by entering the agreement. The Privacy Policy describes Fathom as a processor for Team, Business and Enterprise accounts, and as its own controller for some other data. Fathom reports a security incident “no later than 72 hours after becoming aware”. EU and UK standard contractual clauses are included.",
+    "sources": [
+     {
+      "title": "Fathom: Terms of Service (updated March 4, 2026)",
+      "url": "https://www.fathom.ai/terms"
+     },
+     {
+      "title": "Fathom: Data Processing Agreement (updated May 5, 2026)",
+      "url": "https://www.fathom.ai/dpa"
+     },
+     {
+      "title": "Fathom: Privacy Policy (updated August 16, 2026)",
+      "url": "https://www.fathom.ai/privacy"
+     }
+    ]
+   },
+   {
+    "topic": "HIPAA and BAA",
+    "text": "In the Terms, any plan: if HIPAA applies to you, Fathom's BAA “is hereby incorporated by reference.” The help center calls it a “blanket BAA”. You don't have to sign anything, and you can ask for a signed copy. On the pricing page: HIPAA with a standard BAA is listed from the Team plan up, and Enterprise can ask for a custom BAA. The two don't match for Free and Premium. Ask Fathom in writing if you're on either. What the BAA allows: unless your agreement adds limits, section 3 says Fathom “is permitted to use and disclose PHI outside of the United States to provide the Services”. It also “may de-identify PHI” and “may aggregate PHI for its own purposes.” The BAA doesn't say whether de-identified patient data can go into Fathom's AI training. The training opt-out is a separate setting.",
+    "sources": [
+     {
+      "title": "Fathom: Terms of Service (updated March 4, 2026)",
+      "url": "https://www.fathom.ai/terms"
+     },
+     {
+      "title": "Fathom Help Center: Is Fathom HIPAA-compliant? (edited March 24, 2025)",
+      "url": "https://help.fathom.video/en/articles/5291265"
+     },
+     {
+      "title": "Fathom: Pricing",
+      "url": "https://www.fathom.ai/pricing"
+     },
+     {
+      "title": "Fathom: Business Associate Agreement (updated September 9, 2026)",
+      "url": "https://www.fathom.ai/baa"
+     }
+    ]
+   },
+   {
+    "topic": "Security certifications",
+    "text": "All plans: SOC 2 Type II. The DPA promises yearly updated reports for SOC 2 Type II, HIPAA and penetration testing. ISO 27001: no. “We don’t have ISO27001, but we do have SOC2, which is similar!” is how the help center puts it. The reports are on the Trust Center.",
+    "sources": [
+     {
+      "title": "Fathom Help Center: Is Fathom secure? (edited September 8, 2025)",
+      "url": "https://help.fathom.video/en/articles/296512"
+     },
+     {
+      "title": "Fathom: Data Processing Agreement (updated May 5, 2026)",
+      "url": "https://www.fathom.ai/dpa"
+     }
+    ]
+   }
+  ],
+  "not_published": [
+   "The full subprocessor list, outside a Trust Center page that didn't load for us.",
+   "How long Fathom's AI providers keep data.",
+   "Whether opting out affects data already used for training.",
+   "Whether de-identified health information is used for training.",
+   "Whether the BAA covers Free and Premium. The Terms and the pricing page differ.",
+   "Any storage region outside the US."
+  ]
+ },
+ {
+  "id": "fireflies",
+  "kind": "app",
+  "name": "Fireflies.ai",
+  "company": "Fireflies.AI Corp.",
+  "checked": "2026-12-27",
+  "page": "https://diasso.dev/providers/fireflies.html",
+  "summary": {
+   "training": "No, on every plan",
+   "retention": "Kept until deleted; auto-delete from 1 week to 2 years on Enterprise",
+   "zero_data_retention": "At the AI vendors: yes, by Fireflies' description. At Fireflies: no",
+   "region": "US by default; Enterprise can store elsewhere, processed in the US"
+  },
+  "facts": [
+   {
+    "topic": "Training on API data",
+    "text": "All plans: no. The Terms of Service say Fireflies “will not use your User Content to train, retrain, fine-tune or otherwise improve any generative artificial intelligence models.” The Privacy Policy says meeting content isn't used for “training internal or external AI models”, and that vendors are barred by contract from training on it. The pages we read don't mention a training switch. What Fireflies can still do: the Terms let it “derive usage, statistical, and other data from your User Content” and use that for “analyzing and improving the Services.” The Terms don't say whether that data is de-identified.",
+    "sources": [
+     {
+      "title": "Fireflies.ai: Terms of Service (updated December 14, 2026)",
+      "url": "https://fireflies.ai/terms-of-service"
+     },
+     {
+      "title": "Fireflies.ai: Privacy Policy (updated September 28, 2026)",
+      "url": "https://fireflies.ai/privacy-policy"
+     }
+    ]
+   },
+   {
+    "topic": "Default retention",
+    "text": "All plans: kept until someone deletes it. By default Fireflies saves four things from a meeting: video, audio, transcript and summary. A deleted meeting can't be recovered. After an account is closed, data is deleted within 30 days. Copies can stay in another user's account, and the Terms allow some for archive, backup and legal reasons. Free, Pro and Business: no automatic delete. Enterprise: auto-delete can be set from 1 week to 2 years, or a custom number of days, with a different time for each of the four. The page says it “applies only to future meetings and not past meetings.” It also follows the meeting owner's setting. If the owner has it off, the meeting stays. Enterprise can also choose not to save video, audio or the transcript at all. Fireflies Talk (dictation): the text is stored on your device, and Fireflies says it doesn't keep a copy.",
+    "sources": [
+     {
+      "title": "Fireflies Knowledge Base: Choose what Fireflies keeps and for how long",
+      "url": "https://guide.fireflies.ai/articles/3598930706"
+     },
+     {
+      "title": "Fireflies Knowledge Base: How to delete meetings",
+      "url": "https://guide.fireflies.ai/articles/1311785862-how-to-delete-a-meeting-from-fireflies"
+     },
+     {
+      "title": "Fireflies.ai: Privacy Policy (updated September 28, 2026)",
+      "url": "https://fireflies.ai/privacy-policy"
+     },
+     {
+      "title": "Fireflies Knowledge Base: How to delete your account",
+      "url": "https://guide.fireflies.ai/articles/7418886518-how-to-delete-fireflies-account"
+     },
+     {
+      "title": "Fireflies.ai: Terms of Service (updated December 14, 2026)",
+      "url": "https://fireflies.ai/terms-of-service"
+     },
+     {
+      "title": "Fireflies Knowledge Base: Auto-delete meetings",
+      "url": "https://guide.fireflies.ai/articles/7870593373-learn-about-the-auto-delete-meeting-feature"
+     },
+     {
+      "title": "Fireflies Knowledge Base: Fireflies Talk privacy",
+      "url": "https://guide.fireflies.ai/articles/8264684551-fireflies-talk-privacy-where-your-dictations-go-and-who-can-see-them"
+     }
+    ]
+   },
+   {
+    "topic": "Zero data retention",
+    "text": "At the AI vendors, all plans: yes, by Fireflies' description. Its Privacy Policy says it has “a Zero Data Retention policy for meeting content”, meaning the content is not “stored by any third-party vendor after processing”. The same policy has a separate part on voice data. It says service providers may extract voice characteristics, and gives an outer limit of three years for destroying them. Ask how the two fit together. At Fireflies itself: no zero option is published. The least it can keep is a summary only, on Enterprise. In that mode the audio and transcript are deleted once the summary is made.",
+    "sources": [
+     {
+      "title": "Fireflies.ai: Privacy Policy (updated September 28, 2026)",
+      "url": "https://fireflies.ai/privacy-policy"
+     },
+     {
+      "title": "Fireflies Knowledge Base: Choose what Fireflies keeps and for how long",
+      "url": "https://guide.fireflies.ai/articles/3598930706"
+     }
+    ]
+   },
+   {
+    "topic": "How to get it",
+    "text": "Training: nothing to turn off. Free, Pro and Business: delete meetings by hand. Deleting several at once needs Pro or above. Enterprise: an admin opens Settings, Team, Recording and Privacy, then Auto-delete meetings, and picks a time for everyone. The default there is to let each person choose. What Fireflies keeps is in the same section. Private Storage is under Settings, Team, Security.",
+    "sources": [
+     {
+      "title": "Fireflies Knowledge Base: Auto-delete meetings",
+      "url": "https://guide.fireflies.ai/articles/7870593373-learn-about-the-auto-delete-meeting-feature"
+     },
+     {
+      "title": "Fireflies Knowledge Base: Choose what Fireflies keeps and for how long",
+      "url": "https://guide.fireflies.ai/articles/3598930706"
+     },
+     {
+      "title": "Fireflies Knowledge Base: How to delete meetings",
+      "url": "https://guide.fireflies.ai/articles/1311785862-how-to-delete-a-meeting-from-fireflies"
+     },
+     {
+      "title": "Fireflies Knowledge Base: Set up Private Storage",
+      "url": "https://guide.fireflies.ai/articles/3687416644-learn-about-private-storage"
+     }
+    ]
+   },
+   {
+    "topic": "Where data is processed",
+    "text": "Free, Pro and Business: stored and processed in the United States, on AWS and Google Cloud. Enterprise: Private Storage keeps meetings apart from other customers' data, or in a storage bucket you own. Processing stays in the US. Fireflies' pages differ on where Private Storage is. One says “Your data will be stored in the EU, but processed in the US.” The setup page says new meetings are stored “on Google Cloud in US West (Los Angeles)”, and also that you choose the location during setup. Get the location in writing. All plans: the Privacy Policy says data may be processed in the US “and other countries”.",
+    "sources": [
+     {
+      "title": "Fireflies Knowledge Base: Data storage and transfer",
+      "url": "https://guide.fireflies.ai/articles/9596505232-learn-about-data-storage-and-transfer"
+     },
+     {
+      "title": "Fireflies Knowledge Base: Set up Private Storage",
+      "url": "https://guide.fireflies.ai/articles/3687416644-learn-about-private-storage"
+     },
+     {
+      "title": "Fireflies.ai: Privacy Policy (updated September 28, 2026)",
+      "url": "https://fireflies.ai/privacy-policy"
+     }
+    ]
+   },
+   {
+    "topic": "Subprocessor list",
+    "text": "The list is at trust.fireflies.ai/subprocessors. That page didn't load as readable text for us, so we haven't checked the names. Business and Enterprise: Fireflies says customers may object to new subprocessors under the DPA. The notice period isn't on the pages we could read.",
+    "sources": [
+     {
+      "title": "Fireflies Knowledge Base: Data storage and transfer",
+      "url": "https://guide.fireflies.ai/articles/9596505232-learn-about-data-storage-and-transfer"
+     },
+     {
+      "title": "Fireflies Knowledge Base: Updates to the Privacy Policy, Terms and DPA",
+      "url": "https://guide.fireflies.ai/articles/6892479029-fireflies-ai-updates-to-our-privacy-policy-terms-of-service-data-processing-addendum"
+     }
+    ]
+   },
+   {
+    "topic": "DPA",
+    "text": "Companies, any plan: the Terms say that if you are an organization or act for one, “these Terms incorporate by reference” the DPA. Business and Enterprise: the knowledge base describes the DPA's protections only for these two plans. There's also a page where a company enters its name and signs a DPA. We couldn't read the DPA text, because that page shows only the signing form. If you're on Free or Pro, ask Fireflies to confirm that it covers you. Transfers from the EU and UK rely on the Data Privacy Framework and standard contractual clauses.",
+    "sources": [
+     {
+      "title": "Fireflies.ai: Terms of Service (updated December 14, 2026)",
+      "url": "https://fireflies.ai/terms-of-service"
+     },
+     {
+      "title": "Fireflies Knowledge Base: Updates to the Privacy Policy, Terms and DPA",
+      "url": "https://guide.fireflies.ai/articles/6892479029-fireflies-ai-updates-to-our-privacy-policy-terms-of-service-data-processing-addendum"
+     },
+     {
+      "title": "Fireflies.ai: Sign the Data Processing Agreement",
+      "url": "https://fireflies.ai/dpa"
+     }
+    ]
+   },
+   {
+    "topic": "HIPAA and BAA",
+    "text": "Free, Pro and Business: no. The Terms ban protected health information “unless you have entered into a business associate agreement”, and Fireflies offers one only on Enterprise. Enterprise: yes, after two steps. Turn on Private Storage, then email security@fireflies.ai for a BAA and sign it. Fireflies says to do both “before you add protected health information”. If the plan is downgraded or Private Storage is turned off, HIPAA cover ends. Dictation: keep it away from patient records. The Privacy Policy says Fireflies Talk reads what's on your screen and tells users “do not use it while viewing protected health information”. The page also calls the setup self-service, but the BAA step is an email.",
+    "sources": [
+     {
+      "title": "Fireflies.ai: Terms of Service (updated December 14, 2026)",
+      "url": "https://fireflies.ai/terms-of-service"
+     },
+     {
+      "title": "Fireflies Knowledge Base: Set up HIPAA compliance for your workspace",
+      "url": "https://guide.fireflies.ai/articles/3704059205-set-up-hipaa-compliance-for-your-workspace"
+     },
+     {
+      "title": "Fireflies.ai: Privacy Policy (updated September 28, 2026)",
+      "url": "https://fireflies.ai/privacy-policy"
+     },
+     {
+      "title": "Fireflies.ai: HIPAA",
+      "url": "https://fireflies.ai/hipaa"
+     }
+    ]
+   },
+   {
+    "topic": "Security certifications",
+    "text": "All plans: SOC 2 Type II, and ISO/IEC 42001, which covers how a company manages AI. Fireflies also says it complies with GDPR and is on the EU-US Data Privacy Framework list. ISO 27001 isn't mentioned on the pages we read. Enterprise: “HIPAA-ready” is Fireflies' own wording. It means Enterprise with Private Storage and a signed BAA.",
+    "sources": [
+     {
+      "title": "Fireflies.ai: Security",
+      "url": "https://fireflies.ai/security"
+     },
+     {
+      "title": "Fireflies Knowledge Base: Data storage and transfer",
+      "url": "https://guide.fireflies.ai/articles/9596505232-learn-about-data-storage-and-transfer"
+     },
+     {
+      "title": "Fireflies.ai: Pricing",
+      "url": "https://fireflies.ai/pricing"
+     }
+    ]
+   }
+  ],
+  "not_published": [
+   "The subprocessor names, outside a Trust Center page that didn't load for us.",
+   "The DPA text, outside the signing form.",
+   "How many days' notice you get before a new subprocessor is added.",
+   "Whether data Fireflies derives from your content is de-identified.",
+   "One clear answer on where Private Storage is located."
+  ]
+ },
+ {
   "id": "gemini-app",
   "kind": "app",
   "name": "Gemini app and Gemini in Google Workspace",
@@ -12874,6 +13269,215 @@
   ]
  },
  {
+  "id": "granola",
+  "kind": "app",
+  "name": "Granola",
+  "company": "Granola, Inc.",
+  "checked": "2026-12-27",
+  "page": "https://diasso.dev/providers/granola.html",
+  "summary": {
+   "training": "Basic and Business: yes, anonymized, unless you opt out. Enterprise: no",
+   "retention": "Kept until deleted; transcript timer from 1 day to 1 year. Meeting audio isn't kept",
+   "zero_data_retention": "Not published",
+   "region": "US only (AWS)"
+  },
+  "facts": [
+   {
+    "topic": "Training on API data",
+    "text": "Basic and Business: yes, on anonymized data, unless you opt out. The help center says: “By default on Basic and Business plans, Granola may use anonymized data to improve our services.” The Platform Terms say the same about these two plans: customer data may be used “unless the Customer affirmatively opts out”. Opting out covers the future only. Asked about older data, Granola answers: “We can't guarantee that anonymized data wasn't used before you changed the setting.” The Privacy Policy adds that data already used in a model “may remain in those models and datasets indefinitely”. Enterprise: no. “Enterprise customers are opted out by default.” The contract allows it only if the customer opts in. One conflict: the DPA says in one clause that Granola may use de-identified data “Unless opted out”, and in the next that it may do so “Where Users choose to opt in”. The Platform Terms and the help center both describe an opt-out for Basic and Business. Outside AI companies, all plans: Granola says its agreements with all model providers “prohibit them from training on your data.”",
+    "sources": [
+     {
+      "title": "Granola Help Center: Models and training",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/model-training"
+     },
+     {
+      "title": "Granola: Platform Terms of Service (updated December 19, 2025)",
+      "url": "https://www.granola.ai/static/Granola-Platform-Terms-2025-12-19.pdf"
+     },
+     {
+      "title": "Granola Help Center: Security, privacy and data FAQs",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/security-privacy-data-faqs"
+     },
+     {
+      "title": "Granola: Privacy Policy (effective September 8, 2026)",
+      "url": "https://docs.granola.ai/help-center/policies/privacy-policy"
+     },
+     {
+      "title": "Granola: Data Processing Addendum (updated July 17, 2026)",
+      "url": "https://docs.granola.ai/help-center/policies/data-processing-addendum"
+     }
+    ]
+   },
+   {
+    "topic": "Default retention",
+    "text": "All plans: “Notes and transcripts are retained indefinitely unless deleted or a transcript auto-deletion period is set.” On Basic, the pricing page shows 30 days of meeting history. Granola doesn't say whether older notes are deleted or just hidden. Basic and Business: each person can set their own transcript timer, from 1 day to 1 year. Enterprise: an admin can set it for everyone. The shortest choice deletes a transcript about 10 minutes after the notes are made. What the timer misses: it deletes transcripts only. The notes stay. Turning it on starts a one-week wait before anything is deleted. Meeting audio: on a computer it's transcribed live and not stored. On a phone it's cached, then deleted after transcription. Dictation: voice typing is different. By default its audio stays on your computer for 24 hours and the text stays until you delete it. Deleting: a note stays in the trash for up to 30 days. After an account is deleted, data is removed within 30 days.",
+    "sources": [
+     {
+      "title": "Granola Help Center: Security, privacy and data FAQs",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/security-privacy-data-faqs"
+     },
+     {
+      "title": "Granola: Pricing",
+      "url": "https://www.granola.ai/pricing"
+     },
+     {
+      "title": "Granola Help Center: Transcript auto-deletion",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/transcript-auto-deletion"
+     },
+     {
+      "title": "Granola: Security and privacy",
+      "url": "https://www.granola.ai/security"
+     },
+     {
+      "title": "Granola Help Center: Dictation history and privacy",
+      "url": "https://docs.granola.ai/help-center/voice-typing/dictation-history-and-privacy"
+     },
+     {
+      "title": "Granola Help Center: Deleting and restoring notes",
+      "url": "https://docs.granola.ai/help-center/taking-notes/deleting-notes"
+     }
+    ]
+   },
+   {
+    "topic": "Zero data retention",
+    "text": "All plans: not published. Granola doesn't describe a mode where nothing is stored. The nearest is Enterprise with transcripts set to delete after the notes are made. Granola's public pages don't say how long its AI and transcription providers keep text. They do say audio is deleted from “any third-party services” once transcription is done.",
+    "sources": [
+     {
+      "title": "Granola Help Center: Transcript auto-deletion",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/transcript-auto-deletion"
+     },
+     {
+      "title": "Granola Help Center: Security, privacy and data FAQs",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/security-privacy-data-faqs"
+     }
+    ]
+   },
+   {
+    "topic": "How to get it",
+    "text": "Basic and Business: each person opens Settings, Preferences, and under Data and sharing turns off “Use my data to improve models for everyone”. The Android app doesn't have the switch yet, but changing it on a computer applies everywhere. The transcript timer is in the same place. Business, for admins: there's no team-wide switch. “On the Business plan, each user opts out individually.” Enterprise: training is already off, and changes to it go through Granola's sales team. Admins set the transcript timer under Settings, Workspace, General. They can also have personal details hidden in transcripts and control who can open shared links.",
+    "sources": [
+     {
+      "title": "Granola Help Center: Models and training",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/model-training"
+     },
+     {
+      "title": "Granola Help Center: Transcript auto-deletion",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/transcript-auto-deletion"
+     },
+     {
+      "title": "Granola Help Center: Security, privacy and data FAQs",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/security-privacy-data-faqs"
+     },
+     {
+      "title": "Granola: Enterprise",
+      "url": "https://www.granola.ai/enterprise"
+     }
+    ]
+   },
+   {
+    "topic": "Where data is processed",
+    "text": "All plans: stored on AWS in the United States. “We don't offer EU, UK, or other regional data residency at this time.” Granola works from the US and the UK, and the DPA lets it move personal data to countries where it or its subprocessors operate. Notes are also cached on each person's own device.",
+    "sources": [
+     {
+      "title": "Granola Help Center: Security, privacy and data FAQs",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/security-privacy-data-faqs"
+     },
+     {
+      "title": "Granola: Privacy Policy (effective September 8, 2026)",
+      "url": "https://docs.granola.ai/help-center/policies/privacy-policy"
+     },
+     {
+      "title": "Granola: Data Processing Addendum (updated July 17, 2026)",
+      "url": "https://docs.granola.ai/help-center/policies/data-processing-addendum"
+     }
+    ]
+   },
+   {
+    "topic": "Subprocessor list",
+    "text": "The list is on Granola's Trust Center, which didn't load as a readable page for us, so we haven't checked the names. The security page names Deepgram and Assembly for transcription, and OpenAI and Anthropic for AI. The DPA promises at least 10 days' notice, given by updating the list. A customer has 30 days from then to object, so a new one can start before that window closes.",
+    "sources": [
+     {
+      "title": "Granola: Data Processing Addendum (updated July 17, 2026)",
+      "url": "https://docs.granola.ai/help-center/policies/data-processing-addendum"
+     },
+     {
+      "title": "Granola: Security and privacy",
+      "url": "https://www.granola.ai/security"
+     }
+    ]
+   },
+   {
+    "topic": "DPA",
+    "text": "All plans: yes. The pricing page lists a DPA for Basic, Business and Enterprise. It includes the EU and UK standard contractual clauses. Granola aims to report a security incident without undue delay, “typically within 72 hours”. The public pages differ on how you get it: the security page says it's “available on request”, while the full text is posted in the help center.",
+    "sources": [
+     {
+      "title": "Granola: Pricing",
+      "url": "https://www.granola.ai/pricing"
+     },
+     {
+      "title": "Granola: Data Processing Addendum (updated July 17, 2026)",
+      "url": "https://docs.granola.ai/help-center/policies/data-processing-addendum"
+     },
+     {
+      "title": "Granola Help Center: Security, privacy and data FAQs",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/security-privacy-data-faqs"
+     },
+     {
+      "title": "Granola: Security and privacy",
+      "url": "https://www.granola.ai/security"
+     }
+    ]
+   },
+   {
+    "topic": "HIPAA and BAA",
+    "text": "Basic and Business: no. “HIPAA support and BAAs are not available on Basic or Business plans.” The Platform Terms bar health information on any plan unless Granola agrees in writing. Enterprise: yes, but it isn't automatic. You contact sales, have HIPAA turned on for the workspace, and sign a BAA. A limit on the BAA: “Our BAA currently covers the Granola desktop and laptop apps only.” That's in the FAQ. The main HIPAA page, the pricing page and the Enterprise page don't mention it. Ask about the phone and watch apps, and about MCP and API connections, before anyone uses them for patient meetings.",
+    "sources": [
+     {
+      "title": "Granola Help Center: Is Granola HIPAA compliant?",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/is-granola-hipaa-compliant"
+     },
+     {
+      "title": "Granola: Platform Terms of Service (updated December 19, 2025)",
+      "url": "https://www.granola.ai/static/Granola-Platform-Terms-2025-12-19.pdf"
+     },
+     {
+      "title": "Granola Help Center: Security, privacy and data FAQs",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/security-privacy-data-faqs"
+     },
+     {
+      "title": "Granola: Pricing",
+      "url": "https://www.granola.ai/pricing"
+     },
+     {
+      "title": "Granola: Enterprise",
+      "url": "https://www.granola.ai/enterprise"
+     }
+    ]
+   },
+   {
+    "topic": "Security certifications",
+    "text": "All plans: SOC 2 Type II, since July 2025. The report is in the Trust Center and you have to request access. ISO 27001: “ISO 27001 is not yet available.” Granola also says it is “not currently FERPA compliant” and doesn't hold the NHS DSP Toolkit accreditation.",
+    "sources": [
+     {
+      "title": "Granola: Security and privacy",
+      "url": "https://www.granola.ai/security"
+     },
+     {
+      "title": "Granola Help Center: Security, privacy and data FAQs",
+      "url": "https://docs.granola.ai/help-center/consent-security-privacy/security-privacy-data-faqs"
+     }
+    ]
+   }
+  ],
+  "not_published": [
+   "The subprocessor list, outside a Trust Center page that didn't load for us.",
+   "How long Granola's AI providers keep transcript text.",
+   "What happens to Basic notes older than 30 days.",
+   "Any storage region outside the US.",
+   "When the BAA will cover the phone apps."
+  ]
+ },
+ {
   "id": "grok",
   "kind": "app",
   "name": "Grok app (grok.com and mobile)",
@@ -13114,6 +13718,224 @@
    "Which terms a brand-new team on the X Subscription gets; the two team addenda cover teams that existed on October 7, 2026.",
    "The data residency regions offered on Enterprise.",
    "The SOC 2 auditor, period and scope (Trust Center access request)."
+  ]
+ },
+ {
+  "id": "lovable",
+  "kind": "app",
+  "name": "Lovable",
+  "company": "Lovable Labs Incorporated",
+  "checked": "2026-12-27",
+  "page": "https://diasso.dev/providers/lovable.html",
+  "summary": {
+   "training": "Free and Pro: yes, unless you opt out. Business and Enterprise: no",
+   "retention": "Kept while the account is open; deleted projects go after 60 days",
+   "zero_data_retention": "Enterprise only, for model providers, if one setting is off",
+   "region": "App data: Americas, Europe or Asia Pacific. EU AI requests: Enterprise only"
+  },
+  "facts": [
+   {
+    "topic": "Training on API data",
+    "text": "Free and Pro: yes, unless you opt out. Since September 9, 2026, Lovable may train on prompts, attached images and files, code, project files, generated output and usage data. Opting out is free and covers new training only. It “does not retract content from training datasets assembled, or models trained, before you opted out.” The Privacy Policy also says trained staff may review this content. Business and Enterprise: no. Workspace data is “excluded from model training by default”, and the DPA says Lovable won't use customer personal data to train any AI model. The DPA has a loose end, though. Section 9 lists “training or tuning proprietary machine-learning models used to deliver the Services” as a use of Service Data, meaning data about how you use the product, and says you can't opt out of that. Section 10 says de-identified and aggregated data from customer personal data “is not used for AI/ML training.” Ask Lovable how the two fit together. People who use your apps, all plans: what they enter isn't used for training. In the Terms: the training license names no plan. The Privacy Policy overrides that section where they conflict, and it leaves Business and Enterprise content out.",
+    "sources": [
+     {
+      "title": "Lovable Docs: Manage training data and privacy",
+      "url": "https://docs.lovable.dev/features/business/data-opt-out"
+     },
+     {
+      "title": "Lovable: Privacy Policy (updated September 15, 2026)",
+      "url": "https://lovable.dev/privacy"
+     },
+     {
+      "title": "Lovable: Data Processing Agreement (updated November 6, 2025)",
+      "url": "https://lovable.dev/data-processing-agreement"
+     },
+     {
+      "title": "Lovable: Terms of Service (updated August 28, 2026)",
+      "url": "https://lovable.dev/terms"
+     }
+    ]
+   },
+   {
+    "topic": "Default retention",
+    "text": "All plans: no fixed number of days. Lovable keeps your account and content while the account is open, then deletes or de-identifies it. Deleted projects and workspaces: kept for 60 days so they can be restored, then deleted for good. That includes the project chat. Deleted accounts: 30 days to change your mind, then removed. Business and Enterprise: under the DPA, you have 30 days after the agreement ends to ask in writing for return or deletion. After that Lovable may delete or anonymize the data when it chooses. Deleted data can stay in backups “for a limited time”, with no number given. Service Data is kept indefinitely in anonymized, aggregated form. Enterprise audit logs: 13 weeks.",
+    "sources": [
+     {
+      "title": "Lovable: Privacy Policy (updated September 15, 2026)",
+      "url": "https://lovable.dev/privacy"
+     },
+     {
+      "title": "Lovable Docs: Delete a project",
+      "url": "https://docs.lovable.dev/features/projects/delete-project"
+     },
+     {
+      "title": "Lovable Docs: Delete a workspace",
+      "url": "https://docs.lovable.dev/introduction/delete-workspace"
+     },
+     {
+      "title": "Lovable Docs: Delete account",
+      "url": "https://docs.lovable.dev/introduction/delete-account"
+     },
+     {
+      "title": "Lovable: Data Processing Agreement (updated November 6, 2025)",
+      "url": "https://lovable.dev/data-processing-agreement"
+     },
+     {
+      "title": "Lovable Docs: Lovable for Enterprise",
+      "url": "https://docs.lovable.dev/introduction/lovable-for-enterprise"
+     }
+    ]
+   },
+   {
+    "topic": "Zero data retention",
+    "text": "This is about what the AI model companies keep. Lovable itself keeps your prompts and projects on every plan. Enterprise: yes, if the Extended-retention models setting is off. Then “the workspace uses only zero-data-retention models”. If it's on, some model providers keep prompts and outputs for up to 30 days for security, trust and safety, and up to 2 years for flagged content or a legal hold. They don't train on it. On December 17, 2026, Lovable turned the setting on in Enterprise workspaces where no admin or owner had chosen. It left alone any workspace whose agreement requires zero retention. Free, Pro and Business: no such setting. The docs list Claude models and several others as “not zero-data-retention models. Their provider stores requests.” The Security page is broader than that. It says contracts restrict AI providers “from training on or retaining customer data.” Go by the settings page.",
+    "sources": [
+     {
+      "title": "Lovable Docs: Access settings (data region, extended-retention models)",
+      "url": "https://docs.lovable.dev/features/privacy-and-security-settings"
+     },
+     {
+      "title": "Lovable Docs: AI features in your app (which models keep requests)",
+      "url": "https://docs.lovable.dev/features/ai"
+     },
+     {
+      "title": "Lovable: Security",
+      "url": "https://lovable.dev/security"
+     }
+    ]
+   },
+   {
+    "topic": "How to get it",
+    "text": "Training opt-out, Free and Pro: Account settings, Preferences, AI model training. Turn off “Use my Lovable content for model training”. It covers only that person. Others in the same project keep their own setting. Business and Enterprise: nothing to do for training. Zero-retention models, Enterprise: an admin or owner opens Workspace settings, Admin, Data, and turns off Extended-retention models. Data a provider already kept stays for that provider's own period.",
+    "sources": [
+     {
+      "title": "Lovable Docs: Manage training data and privacy",
+      "url": "https://docs.lovable.dev/features/business/data-opt-out"
+     },
+     {
+      "title": "Lovable Docs: Access settings (data region, extended-retention models)",
+      "url": "https://docs.lovable.dev/features/privacy-and-security-settings"
+     }
+    ]
+   },
+   {
+    "topic": "Where data is processed",
+    "text": "App data, all plans: the built-in backend runs in the Americas, Europe or Asia Pacific. By default it's the region closest to you. “You cannot change a project's region after the backend is enabled”. Business and Enterprise: an admin can set one region for all new projects. Enterprise can ask for a single country. AI requests: a separate matter. On Enterprise, the EU inference setting keeps model requests on EU endpoints. It's off by default. Even when it's on, web search, web fetch and website import “process the data they receive in the United States.” Free, Pro and Business can't turn it on. Everything else: the Privacy Policy says Lovable and its providers process personal data in a number of countries, including the US.",
+    "sources": [
+     {
+      "title": "Lovable Docs: Built-in backend (regions)",
+      "url": "https://docs.lovable.dev/features/cloud"
+     },
+     {
+      "title": "Lovable Docs: Access settings (data region, extended-retention models)",
+      "url": "https://docs.lovable.dev/features/privacy-and-security-settings"
+     },
+     {
+      "title": "Lovable Docs: EU inference",
+      "url": "https://docs.lovable.dev/features/eu-inference"
+     },
+     {
+      "title": "Lovable: Privacy Policy (updated September 15, 2026)",
+      "url": "https://lovable.dev/privacy"
+     }
+    ]
+   },
+   {
+    "topic": "Subprocessor list",
+    "text": "The list is on the Trust Center (trust.lovable.dev/subprocessors), which didn't load as readable text for us. Lovable's own Sub-Processors page just links there. The EU inference page names some: Google Cloud Vertex AI, Amazon Bedrock and Microsoft Azure for models, and Exa, Firecrawl and Browserbase for web tools. Business and Enterprise: the DPA says Lovable tells you about changes by updating the list. You then have 20 business days to object. If it can't be settled, you can end the agreement and get prepaid fees back.",
+    "sources": [
+     {
+      "title": "Lovable: Sub-Processors List (points to the Trust Center)",
+      "url": "https://lovable.dev/subprocessors"
+     },
+     {
+      "title": "Lovable Docs: EU inference",
+      "url": "https://docs.lovable.dev/features/eu-inference"
+     },
+     {
+      "title": "Lovable: Data Processing Agreement (updated November 6, 2025)",
+      "url": "https://lovable.dev/data-processing-agreement"
+     }
+    ]
+   },
+   {
+    "topic": "DPA",
+    "text": "Business and Enterprise: yes, included. It's part of the terms, so there's nothing to sign, and you can download a copy Lovable has signed. Enterprise can ask for a custom one. Free and Pro: no. “Free and Pro plans don't include it.” If you downgrade from Business, it stops applying. What's in it: EU and UK standard contractual clauses, and notice of a data breach “without undue delay after confirming” it. Which company: the DPA and Terms name Lovable Labs Incorporated in Boston. The Privacy Policy names Lovable Labs Sweden AB in Stockholm. For orders on or after January 1, 2027, a buyer billed in the Americas signs with the US company, and everyone else with the Swedish one.",
+    "sources": [
+     {
+      "title": "Lovable Docs: FAQ",
+      "url": "https://docs.lovable.dev/introduction/faq"
+     },
+     {
+      "title": "Lovable Docs: Subscription plans",
+      "url": "https://docs.lovable.dev/introduction/subscription-plans"
+     },
+     {
+      "title": "Lovable: Data Processing Agreement (updated November 6, 2025)",
+      "url": "https://lovable.dev/data-processing-agreement"
+     },
+     {
+      "title": "Lovable: Terms of Service (updated August 28, 2026)",
+      "url": "https://lovable.dev/terms"
+     },
+     {
+      "title": "Lovable: Privacy Policy (updated September 15, 2026)",
+      "url": "https://lovable.dev/privacy"
+     },
+     {
+      "title": "Lovable: General Terms and Conditions, for order-form customers",
+      "url": "https://lovable.dev/terms-of-service"
+     }
+    ]
+   },
+   {
+    "topic": "HIPAA and BAA",
+    "text": "All plans: no. The Enterprise docs say: “Lovable does not currently sign Business Associate Agreements and is not HIPAA-compliant. Do not upload protected health information or other restricted categories of data.” The FAQ says the same. Other data you can't put in: the Terms also rule out payment card data, financial account numbers, government identifiers and biometric data, unless your plan or a written agreement allows it. The docs say this includes the apps you build. The DPA for Business and Enterprise has its own ban on health information and other sensitive data. For regulated data, Lovable says to contact sales before you build.",
+    "sources": [
+     {
+      "title": "Lovable Docs: Lovable for Enterprise",
+      "url": "https://docs.lovable.dev/introduction/lovable-for-enterprise"
+     },
+     {
+      "title": "Lovable Docs: FAQ",
+      "url": "https://docs.lovable.dev/introduction/faq"
+     },
+     {
+      "title": "Lovable: Terms of Service (updated August 28, 2026)",
+      "url": "https://lovable.dev/terms"
+     },
+     {
+      "title": "Lovable: Data Processing Agreement (updated November 6, 2025)",
+      "url": "https://lovable.dev/data-processing-agreement"
+     }
+    ]
+   },
+   {
+    "topic": "Security certifications",
+    "text": "Lovable lists SOC 2 Type II, ISO 27001:2022 and AIUC-1, a security standard for AI agents. It points to its Trust Center for the details, and that page didn't load for us, so we couldn't check dates or scope. Your apps: these certifications are Lovable's. No page we read says they cover the apps you build.",
+    "sources": [
+     {
+      "title": "Lovable Docs: FAQ",
+      "url": "https://docs.lovable.dev/introduction/faq"
+     },
+     {
+      "title": "Lovable Docs: Lovable for Enterprise",
+      "url": "https://docs.lovable.dev/introduction/lovable-for-enterprise"
+     },
+     {
+      "title": "Lovable: Security",
+      "url": "https://lovable.dev/security"
+     }
+    ]
+   }
+  ],
+  "not_published": [
+   "How long Lovable keeps prompts and project chat while an account is open.",
+   "How long deleted data stays in backups.",
+   "The subprocessor list, outside a Trust Center page that didn't load for us.",
+   "How long model providers keep prompts on Free, Pro and Business.",
+   "How DPA section 9 (training on Service Data) fits with section 10 (no AI training).",
+   "Dates and scope of the SOC 2 and ISO 27001 reports, outside the Trust Center."
   ]
  },
  {
@@ -14761,6 +15583,175 @@
    "Whether the Enterprise retention slider covers anything beyond Zap history.",
    "EU hosting (Zapier says it isn't supported).",
    "The name of the SOC 2 auditor."
+  ]
+ },
+ {
+  "id": "zoom-ai-companion",
+  "kind": "app",
+  "name": "Zoom AI Companion (now ZoomMate)",
+  "company": "Zoom Communications, Inc.",
+  "checked": "2026-12-27",
+  "page": "https://diasso.dev/providers/zoom-ai-companion.html",
+  "summary": {
+   "training": "No for Meetings and Chat. Contact center products: only if the customer opts in",
+   "retention": "Follows your Zoom settings; defaults not on the pages we could read",
+   "zero_data_retention": "At outside AI companies: yes, with exceptions. Transcripts: an admin can set zero days",
+   "region": "Depends on where the account is hosted; ZoomMate is US only"
+  },
+  "facts": [
+   {
+    "topic": "Training on API data",
+    "text": "Basic and paid, for Zoom Workplace (Meetings, Chat and the rest): no. The Terms say Zoom doesn't use “audio, video, chat, screen sharing, attachments or other communications-like Customer Content” to train its own or third-party AI models, “unless authorized through your account settings.” The Terms draw no line between free and paid accounts. What that exception means now: the December 2026 update notes describe an optional training setting for Zoom Virtual Agent and Zoom Contact Center. A customer has to enroll first and can turn it off later. The notes say: “Zoom is not training on Zoom Workplace (including Meetings) data”. Feedback: in ZoomMate, a thumbs up or down can include the prompt, the answer and screenshots. The user sees what will be sent first, and an admin can block the extra detail. Usage data: Zoom owns the telemetry and diagnostic data it collects.",
+    "sources": [
+     {
+      "title": "Zoom: Terms of Service, with update notes (effective December 7, 2026)",
+      "url": "https://www.zoom.com/en/trust/terms/"
+     },
+     {
+      "title": "Zoom: Privacy Statement (updated December 7, 2026)",
+      "url": "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+     },
+     {
+      "title": "Zoom AI Whitepaper: Data governance and privacy",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy"
+     }
+    ]
+   },
+   {
+    "topic": "Default retention",
+    "text": "Basic and paid: Zoom's readable pages give no single number. AI content is stored “in accordance with the retention period for that service”, so a chat follows the chat setting and a transcript follows the transcript setting. Customers can set their own periods for some content. Zoom may keep data longer when the law requires it, or for trust and safety. The HIPAA guide adds that some data may be kept for a time for debugging. My Notes: audio isn't kept after transcription. The notes and transcript are saved in the user's account under separate retention settings. ZoomMate: an uploaded file is stored “for up to seven days”. Screenshots and other data from its browser sessions may be saved in the user's conversation history. The default periods are in support articles we couldn't read.",
+    "sources": [
+     {
+      "title": "Zoom AI Whitepaper: Data governance and privacy",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy"
+     },
+     {
+      "title": "Zoom: HIPAA Compliance guide",
+      "url": "https://kgrbaj.files.cmp.optimizely.com/download/assets/hipaa-compliance-guide.pdf/e34cc93867fd11ee98cd0e134a0acb97"
+     },
+     {
+      "title": "Zoom AI Whitepaper: My Notes",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/my-notes"
+     },
+     {
+      "title": "Zoom AI Whitepaper: ZoomMate",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/zoommate"
+     }
+    ]
+   },
+   {
+    "topic": "Zero data retention",
+    "text": "At the outside AI companies: yes, with an exception. Zoom says it has “zero data retention policies in place”, so these companies don't keep customer content, “with limited exceptions for trust and safety purposes”. At Zoom, for meeting summaries: an admin can turn off and lock the Meeting transcript setting, or set transcript retention to zero days. The temporary text is then thrown away once the summary is made. The summary itself is kept. What this doesn't cover: My Notes and cloud recordings. Zoom says these controls “are not compatible with My Notes”, and a cloud recording can still save its own transcript.",
+    "sources": [
+     {
+      "title": "Zoom AI Whitepaper: Data governance and privacy",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy"
+     },
+     {
+      "title": "Zoom AI Whitepaper: My Notes",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/my-notes"
+     }
+    ]
+   },
+   {
+    "topic": "How to get it",
+    "text": "Training: nothing to turn off for Meetings or Chat. Zero-day transcripts: an admin changes the Meeting transcript setting for the account or a group in the Zoom web portal. My Notes and cloud recordings have separate settings there. Keeping data away from outside AI companies: Zoom has two other set-ups. In one, outside models run only through Amazon Bedrock. In the other, only Zoom's own models are used, and some features may be missing. You ask Zoom support to find out which one you have and to change it. The page doesn't say which plans can.",
+    "sources": [
+     {
+      "title": "Zoom AI Whitepaper: Data governance and privacy",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy"
+     },
+     {
+      "title": "Zoom AI Whitepaper: Models, processing, storage and usage",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+     }
+    ]
+   },
+   {
+    "topic": "Where data is processed",
+    "text": "Basic and paid: it depends on where your Zoom account is hosted and on its settings. The standard set-up, which sends requests to several AI companies, runs on Zoom's US-based cluster. Accounts hosted in the EU or Australia: Zoom uses the Amazon Bedrock set-up, or its own models if you choose. Accounts hosted in other regions: Zoom's own models. ZoomMate, the assistant: it's “currently available for customers hosted on Zoom’s United States-based infrastructure. Global regions are not currently supported”. Meetings with outsiders: content shared between two accounts may be processed under the other account's settings.",
+    "sources": [
+     {
+      "title": "Zoom AI Whitepaper: Models, processing, storage and usage",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/models-processing-storage-and-usage"
+     },
+     {
+      "title": "Zoom AI Whitepaper: Feature availability table",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/feature-availability"
+     },
+     {
+      "title": "Zoom AI Whitepaper: ZoomMate",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/zoommate"
+     },
+     {
+      "title": "Zoom AI Whitepaper: Data governance and privacy",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy"
+     }
+    ]
+   },
+   {
+    "topic": "Subprocessor list",
+    "text": "One list for all plans, effective December 14, 2026. For AI it includes Anthropic, OpenAI, Google Cloud and Perplexity. The entries say they get customer content only if AI features are turned on. The DPA promises at least 30 business days' notice of a new one, but only to people who sign up by email on that page. You then have 15 business days to object. In an emergency, Zoom can tell you afterwards, within 7 business days.",
+    "sources": [
+     {
+      "title": "Zoom: Subprocessors (effective December 14, 2026)",
+      "url": "https://www.zoom.com/en/trust/subprocessors/"
+     },
+     {
+      "title": "Zoom: Global Data Processing Addendum (November 2024)",
+      "url": "https://media.zoom.com/download/assets/zoom-global-dpa.pdf/dd327ebea27e11efb613d6ba63ed4cee"
+     }
+    ]
+   },
+   {
+    "topic": "DPA",
+    "text": "Basic and paid: yes. Zoom's Global Data Processing Addendum “forms part of the Master Subscription Agreement, Terms of Service, Terms of Use, or any other agreement” for its services. The version on Zoom's site is dated November 2024. It tells customers of a confirmed personal data breach “without undue delay”, with no number of hours. Zoom also lists some purposes for which it acts as an independent controller.",
+    "sources": [
+     {
+      "title": "Zoom: Global Data Processing Addendum (November 2024)",
+      "url": "https://media.zoom.com/download/assets/zoom-global-dpa.pdf/dd327ebea27e11efb613d6ba63ed4cee"
+     }
+    ]
+   },
+   {
+    "topic": "HIPAA and BAA",
+    "text": "With a signed BAA: yes, AI included. The whitepaper says: “Zoom AI and ZoomMate features are available to Zoom accounts operating under a Business Associate Agreement (BAA), including healthcare and higher education organizations.” The security FAQ says Zoom has a standard BAA and points to Zoom for Healthcare. Without one: nothing on Zoom's pages says the AI features are covered. Basic (free) accounts: not published. The pages we could read don't say which plans can sign a BAA, and the support article on it didn't load. Check with Zoom: whether every AI feature is covered, including ones that send data to connected apps or search the web.",
+    "sources": [
+     {
+      "title": "Zoom AI Whitepaper: Data governance and privacy",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/data-governance-and-privacy"
+     },
+     {
+      "title": "Zoom: Security and Compliance FAQ",
+      "url": "https://www.zoom.com/en/trust/legal-compliance/faq/"
+     },
+     {
+      "title": "Zoom: Zoom for Healthcare",
+      "url": "https://www.zoom.com/en/industry/healthcare/"
+     }
+    ]
+   },
+   {
+    "topic": "Security certifications",
+    "text": "Zoom AI features: Zoom says “key Zoom AI features in Zoom Workplace (previously named AI Companion)” are certified for ISO 27001, ISO 27701 and ISO 27017/18, and are in the scope of its SOC 2 report. The word “key” matters, because the page doesn't list which features. Ask for the SOC 2 report and check that yours are named. Zoom as a whole: the Trust Center lists SOC 2 Type 2, SOC 2 with HITRUST, and the same ISO certificates.",
+    "sources": [
+     {
+      "title": "Zoom AI Whitepaper: Security framework",
+      "url": "https://library.zoom.com/ai/ai-whitepaper/security-framework"
+     },
+     {
+      "title": "Zoom: Legal and compliance (certifications)",
+      "url": "https://www.zoom.com/en/trust/legal-compliance/"
+     }
+    ]
+   }
+  ],
+  "not_published": [
+   "Default retention periods for summaries and My Notes, in the pages we could read.",
+   "Which plans can sign a BAA, in the pages we could read.",
+   "Which AI features count as “key” for the ISO and SOC 2 scope.",
+   "When ZoomMate will work for accounts hosted outside the US.",
+   "Which plans can switch to Amazon Bedrock or Zoom-only models."
   ]
  }
 ]
