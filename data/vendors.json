@@ -159,7 +159,7 @@
   "kind": "api",
   "name": "Amazon Bedrock",
   "company": "Amazon Web Services",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "page": "https://diasso.dev/providers/aws-bedrock.html",
   "summary": {
    "training": "No",
@@ -247,6 +247,20 @@
      {
       "title": "AWS: Data Processing Addendum (PDF)",
       "url": "https://d1.awsstatic.com/legal/aws-dpa/aws-dpa.pdf"
+     }
+    ]
+   },
+   {
+    "topic": "Model maker's terms",
+    "text": "Two makers add their own contract. “All OpenAI Services on Amazon Bedrock are sold by OpenAI, excluding certain open-weight models and certain offerings available on AWS GovCloud.” By using them you accept the “OpenAI Services Agreement - Amazon Bedrock”, a separate document for use through Bedrock. AWS is not a party to it. Anthropic also sells its own models on Bedrock, under its “Anthropic on Bedrock - Commercial Terms of Service”, which refer to the Anthropic DPA. AWS's docs say model providers “don't have access to Amazon Bedrock logs or to customer prompts and completions”.",
+    "sources": [
+     {
+      "title": "AWS: Third-party models on Amazon Bedrock (model terms)",
+      "url": "https://aws.amazon.com/legal/bedrock/third-party-models/"
+     },
+     {
+      "title": "AWS docs: Data protection in Amazon Bedrock",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html"
      }
     ]
    },
