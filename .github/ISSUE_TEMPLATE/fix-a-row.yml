@@ -1,0 +1,15 @@
+name: Fix a row
+description: A fact is wrong, out of date or missing
+body:
+  - type: input
+    id: vendor
+    attributes: {label: Vendor}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Link to the vendor's page}
+    validations: {required: true}
+  - type: textarea
+    id: change
+    attributes: {label: What should it say?}
+    validations: {required: true}
