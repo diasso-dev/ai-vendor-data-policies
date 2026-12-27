@@ -63,7 +63,7 @@ The table is the short version. The vendor name opens the full page, with the ex
 | [Perplexity](https://diasso.dev/providers/perplexity.html) | No | Varies by API and model; no days published | Eligible customers, written agreement | Not published | [source](https://www.perplexity.ai/hub/legal/dpa) | 2026-12-26 |
 | [Pinecone](https://diasso.dev/providers/pinecone.html) | No for models offered to others (AI Addendum) | Until you delete; deleted data up to 90 days | Not applicable; BYOC on Enterprise | Region you pick on AWS, GCP or Azure | [source](https://www.pinecone.io/legal/data-processing-addendum/) | 2026-12-26 |
 | [Qdrant Cloud](https://diasso.dev/providers/qdrant-cloud.html) | No training clause; aggregated usage stats only | Until you delete; 30 days after contract end | Not applicable; Hybrid Cloud in your infra | Region you pick on AWS, GCP or Azure | [source](https://cloud.qdrant.io/dpa) | 2026-12-26 |
-| [Reducto](https://diasso.dev/providers/reducto.html) | Standard plan: yes. Growth plan: no | Standard: no fixed period. Growth: API content 24 hours | Growth and Enterprise, through sales | US on Standard; EU and Australia endpoints on Growth | [source](https://reducto.ai/growth-terms/dpa) | 2026-12-27 |
+| [Reducto](https://diasso.dev/providers/reducto.html) | Standard plan: yes. Growth plan: no | Standard: no fixed period. Growth: API content 24 hours | Growth and Enterprise, through sales | US on Standard; EU and Australia endpoints on Growth | [source](https://reducto.ai/growth-terms/dpa) | 2026-12-28 |
 | [Replicate](https://diasso.dev/providers/replicate.html) | No explicit clause; license limits use | API predictions removed after 1 hour | No program; 1-hour removal by default | US (all listed subprocessors) | [source](https://replicate.com/enterprise) | 2026-12-26 |
 | [Runpod](https://diasso.dev/providers/runpod.html) | No explicit clause; anonymized aggregate use allowed | Serverless results 30 min; logs 32 days; volumes until deleted | No program; short result windows by default | Data center you pick; hosts worldwide | [source](https://www.runpod.io/legal/data-processing-agreement) | 2026-12-27 |
 | [Runway](https://diasso.dev/providers/runway.html) | Self-serve: yes (Terms of Use). Enterprise: no | Not published; output URLs expire in 24-48 h | Enterprise agreements only, via sales | Not published; US headquarters | [source](https://runway.com/customer-data-processing-addendum.pdf) | 2026-12-27 |
@@ -128,8 +128,7 @@ Each entry has `summary`, `facts` (topic, text, sources), `not_published` (what 
 
 ## Fix a row
 
-If a row is wrong or out of date, [open an issue](https://github.com/diasso-dev/ai-vendor-data-policies/issues/new?template=fix-a-row.yml) with a link to the vendor's page. That's the most useful thing you can send.
-
+If a row is wrong or out of date, [open an issue](https://github.com/diasso-dev/ai-vendor-data-policies/issues/new?template=fix-a-row.yml) with a link to the vendor's page. That's the most useful thing you can send. 
 The table and `data/vendors.json` are generated, so for those an issue works better than a pull request.
 
 ## Add a vendor

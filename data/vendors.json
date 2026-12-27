@@ -8225,7 +8225,7 @@
   "kind": "api",
   "name": "Reducto (document parsing API)",
   "company": "Reducto, Inc.",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "page": "https://diasso.dev/providers/reducto.html",
   "summary": {
    "training": "Standard plan: yes. Growth plan: no",
@@ -8236,7 +8236,7 @@
   "facts": [
    {
     "topic": "Training on API data",
-    "text": "Standard plan: yes. The Terms (last updated November 23, 2026): “On the Standard plan, including any free usage, we use the content you upload to train and evaluate our AI models and to improve the Services for all of our customers”. People look at it too: “Our team reviews Content and selects it for training and evaluation, so Reducto personnel can see your Content.” The Privacy Policy adds: “We do not screen Content for personal information or remove it before training or evaluation.” Growth plan: no. “Reducto shall not use Customer’s Content or Output to train or fine-tune any AI model, and shall not permit any third party, including any subprocessor, to do so.” On both plans Reducto may train on usage data. The archived April 2026 terms had a license “to develop and improve the Services” and did not name model training.",
+    "text": "Standard plan: yes. The Terms (last updated November 23, 2026): “On the Standard plan, including any free usage, we use the content you upload to train and evaluate our AI models and to improve the Services for all of our customers”. People look at it too: “Our team reviews Content and selects it for training and evaluation, so Reducto personnel can see your Content.” The Privacy Policy adds: “We do not screen Content for personal information or remove it before training or evaluation.” Growth plan: no. “Reducto shall not use Customer’s Content or Output to train or fine-tune any AI model, and shall not permit any third party, including any subprocessor, to do so.” On both plans Reducto may train on usage data. The April 17, 2026 terms had a license “to develop and improve the Services” and did not name model training. The November 6 terms were the first to name it.",
     "sources": [
      {
       "title": "Reducto: Terms of Service",
@@ -8251,14 +8251,18 @@
       "url": "https://reducto.ai/growth-terms"
      },
      {
-      "title": "Internet Archive: Reducto terms as shown on November 3, 2026",
-      "url": "https://web.archive.org/web/20261103072848/https://reducto.ai/terms"
+      "title": "Reducto: Terms of Service, April 17, 2026 version",
+      "url": "https://reducto.ai/legal/archive/terms/2026-04-17"
+     },
+     {
+      "title": "Reducto: Terms of Service, November 6, 2026 version",
+      "url": "https://reducto.ai/legal/archive/terms/2026-11-06"
      }
     ]
    },
    {
     "topic": "Default retention",
-    "text": "Standard plan: no number of days. Content and output are kept “As long as needed to provide the Services and to train, evaluate, and improve our models”, and “Information already used for training remains in trained models.” The Terms say they “do not give you a general right to have us delete Content on request.” If you uploaded something by mistake, you can email support@reducto.ai with the subject “Deletion Request” and Reducto aims to delete it within 30 days. Growth plan: API content is deleted within 24 hours of submission, or of the batch job finishing. What you store in Studio stays until you delete it.",
+    "text": "Standard plan: no number of days. Content and output are kept “As long as needed to provide the Services and to train, evaluate, and improve our models”, and “Information already used for training remains in trained models.” The Terms say they “do not give you a general right to have us delete Content on request.” If you uploaded something by mistake, you can email support@reducto.ai with the subject “Deletion Request” and Reducto aims to delete it within 30 days. Content from before the current terms applied to your account can still be deleted on request. Growth plan: API content is deleted within 24 hours of submission, or of the batch job finishing. What you store in Studio stays until you delete it.",
     "sources": [
      {
       "title": "Reducto: Privacy Policy",
@@ -8393,7 +8397,7 @@
    "An opt-out from training on the Standard plan.",
    "A fixed retention period for Standard plan content.",
    "A DPA for the Standard plan.",
-   "Whether documents uploaded before November 23, 2026 have been used for training."
+   "Whether documents uploaded before the November 6, 2026 terms have been used for training."
   ]
  },
  {
