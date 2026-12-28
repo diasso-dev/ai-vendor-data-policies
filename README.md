@@ -30,7 +30,7 @@ Vendors edit these pages all the time, and you rarely hear about it. When we not
 | July 10, 2026 | [OpenAI API](https://diasso.dev/providers/openai.html) | OpenAI can withdraw zero data retention from a customer for any model, with written notice. Before, it named GPT-5.5, GPT-5.5 Pro and future models. | [old](https://web.archive.org/web/20260709133707/https://developers.openai.com/api/docs/guides/your-data), [new](https://developers.openai.com/api/docs/guides/your-data) |
 | July 1, 2026 | [Parallel](https://diasso.dev/providers/parallel.html) | Parallel used to promise it would not train on your inputs and outputs. Now it can. The exceptions are Enterprise plans with zero data retention and Search calls to the EU endpoint. | [old](https://web.archive.org/web/20260623143424/https://parallel.ai/customer-terms), [new](https://parallel.ai/customer-terms) |
 
-Did we miss one? [Open an issue](https://github.com/diasso-dev/ai-vendor-data-policies/issues/new?template=fix-a-row.yml) with the link. You can click Watch at the top of this repo if you want to hear about new rows.
+Did we miss one? [Open an issue](https://github.com/diasso-dev/ai-vendor-data-policies/issues/new?template=fix-a-row.yml) with the link. You can click Watch at the top of this repo if you want to hear about new rows, or follow the [page](https://diasso.dev/providers/changes.html) by [RSS](https://diasso.dev/providers/changes.xml).
 
 <a id="apis"></a>
 ## Model APIs, vector stores and tracing tools
