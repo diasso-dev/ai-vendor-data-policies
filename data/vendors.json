@@ -5132,7 +5132,7 @@
   "facts": [
    {
     "topic": "Training on API data",
-    "text": "Yes by default. The Terms give Hume a license to use your data “to train, retrain, tune, validate, modify, update, or otherwise improve the Service used by Customer”. You can opt out of that. If you signed a data processing agreement with Hume, it needs your yes first. The same goes for data from Europe (EEA, UK or Switzerland). The API Data Usage Policy still says “Hume AI does not use customer-submitted data for training its own models or improving service offerings.” That page is from July 2023. In August 2026 the docs said the same about the API, though for the EVI voice API they said anonymized data was used by default.",
+    "text": "Yes by default. The Terms give Hume a license to use your data “to train, retrain, tune, validate, modify, update, or otherwise improve the Service used by Customer”. You can opt out of that at any time by emailing assist@hume.ai; Hume then deletes the data it stored and leaves it out of future training. If you signed a data processing agreement with Hume, it needs your yes first. The same goes for data from Europe (EEA, UK or Switzerland). The API Data Usage Policy still says “Hume AI does not use customer-submitted data for training its own models or improving service offerings.” That page is from July 2023. In August 2026 the docs said the same about the API, though for the EVI voice API they said anonymized data was used by default.",
     "sources": [
      {
       "title": "Hume AI: Terms of Service",
