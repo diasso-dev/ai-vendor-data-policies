@@ -1,0 +1,159 @@
+[
+ {
+  "id": "deepgram",
+  "vendor": "Deepgram",
+  "date": "2027-01-31",
+  "when": "From January 31, 2027 (notice added between November 17 and December 22, 2026)",
+  "what": "The default endpoint can leave the US. Traffic that must stay there needs api.us.deepgram.com.",
+  "old": null,
+  "new": {
+   "quote": "After January 31, 2027, Deepgram may serve global endpoint traffic from infrastructure outside the United States to reduce latency.",
+   "url": "https://developers.deepgram.com/trust-security/your-data"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "zoom-ai-companion",
+  "vendor": "Zoom",
+  "date": "2026-12-07",
+  "when": "December 7, 2026",
+  "what": "The no-training promise got an exception for customers who agree to it. Zoom says that's for Virtual Agent and Contact Center data, not Meetings or Chat, and that you enroll at sign-up or renewal.",
+  "old": {
+   "quote": "to train Zoom or third-party artificial intelligence models.",
+   "url": "https://web.archive.org/web/20261207110737/https://www.zoom.com/en/trust/terms/"
+  },
+  "new": {
+   "quote": "to train Zoom or third-party artificial intelligence models, unless authorized through your account settings.",
+   "url": "https://www.zoom.com/en/trust/terms/"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "langsmith",
+  "vendor": "LangSmith",
+  "date": "2026-11-19",
+  "when": "November 19, 2026, changed again December 3",
+  "what": "The terms were split. Enterprise kept the promise not to use customer data. Standard allows product improvement, and training if you opt in (from November 19 to December 3 it was opt-out).",
+  "old": {
+   "quote": "LangChain agrees that it will not use Customer Data to train on, develop, or otherwise improve its products, including any large language models.",
+   "url": "https://web.archive.org/web/20261113164532/https://www.langchain.com/terms-of-service"
+  },
+  "new": {
+   "quote": "LangChain may use Customer Data to (a) train, fine-tune, and develop its models, only if Customer has opted in to such use through the LangSmith Platform, and (b) improve and enhance the LangSmith Platform.",
+   "url": "https://www.langchain.com/standard-terms-of-service"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "reducto",
+  "vendor": "Reducto",
+  "date": "2026-11-18",
+  "when": "November 18, 2026",
+  "what": "The general right to have your content deleted was removed. Mistakes and older uploads can still be deleted.",
+  "old": {
+   "quote": "We complete deletion requests, including removing the Content from our training datasets, within 30 days of the request.",
+   "url": "https://reducto.ai/legal/archive/terms/2026-11-06"
+  },
+  "new": {
+   "quote": "These Terms do not give you a general right to have us delete Content on request.",
+   "url": "https://reducto.ai/terms"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "openrouter",
+  "vendor": "OpenRouter",
+  "date": "2026-11-12",
+  "when": "Between October 31 and November 12, 2026",
+  "what": "Zero data retention got a new definition. It used to mean nothing is stored, now it means no routine storage, with an exception for child abuse material.",
+  "old": {
+   "quote": "Zero Data Retention (ZDR) means that a provider will not store your data for any period of time.",
+   "url": "https://web.archive.org/web/20261031153928/https://openrouter.ai/docs/guides/features/zdr"
+  },
+  "new": {
+   "quote": "Zero Data Retention (ZDR) means no routine storage of prompts or responses after processing, apart from the CSAM exception described on this page.",
+   "url": "https://openrouter.ai/docs/guides/features/zdr"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "reducto",
+  "vendor": "Reducto",
+  "date": "2026-11-06",
+  "when": "November 6, 2026",
+  "what": "Uploads on the Free and Standard plans are used for training. The Growth plan rules it out.",
+  "old": {
+   "quote": "to develop and improve the Services, to develop new offerings or features, and for our other business purposes",
+   "url": "https://reducto.ai/legal/archive/terms/2026-04-17"
+  },
+  "new": {
+   "quote": "On Free and Standard plans, we use Content and Output to train and improve our AI models.",
+   "url": "https://reducto.ai/legal/archive/terms/2026-11-06"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "perplexity",
+  "vendor": "Perplexity API",
+  "date": "2026-10-29",
+  "when": "Between October 3 and October 29, 2026",
+  "what": "Zero data retention needs a written agreement. The Embeddings API still has it by default.",
+  "old": {
+   "quote": "Perplexity maintains a strict Zero Data Retention Policy for the Chat Completions API.",
+   "url": "https://web.archive.org/web/20261003190200/https://docs.perplexity.ai/docs/resources/privacy-security"
+  },
+  "new": {
+   "quote": "Zero Data Retention is not default: ZDR is available only to eligible customers through an account-level configuration under a written agreement with Perplexity.",
+   "url": "https://docs.perplexity.ai/docs/resources/privacy-security"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "gemini-api",
+  "vendor": "Gemini API",
+  "date": "2026-10-26",
+  "when": "October 26, 2026",
+  "what": "Request logs are on by default for new paid projects, kept 55 days unless you pick a shorter time.",
+  "old": {
+   "quote": "As a project owner you have the choice to opt-in to logging of Gemini API calls",
+   "url": "https://web.archive.org/web/20261023084507/https://ai.google.dev/gemini-api/docs/logs-policy"
+  },
+  "new": {
+   "quote": "Logging is on by default for Interactions API calls, and for Generate Content API calls in projects created on or after October 26, 2026.",
+   "url": "https://ai.google.dev/gemini-api/docs/logs-policy"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "mistral",
+  "vendor": "Mistral API",
+  "date": "2026-09-02",
+  "when": "Between August 26 and September 2, 2026",
+  "what": "The line that pay-as-you-go data is not used for training was replaced by a right to opt out. Mistral does not say if the switch starts on or off.",
+  "old": {
+   "quote": "Data used with pay-as-you-go (input and output) is not used to train our artificial intelligence models.",
+   "url": "https://web.archive.org/web/20260826062353/https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models"
+  },
+  "new": {
+   "quote": "Customers retain full control over this processing and have the right to opt out at any time.",
+   "url": "https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "openai",
+  "vendor": "OpenAI API",
+  "date": "2026-07-10",
+  "when": "July 10, 2026",
+  "what": "OpenAI can withdraw zero data retention from a customer for any model, with written notice. Before, it named GPT-5.5, GPT-5.5 Pro and future models.",
+  "old": {
+   "quote": "We reserve the right to make gpt-5.5, gpt-5.5-pro, and future models ineligible for Zero Data Retention or Modified Abuse Monitoring for specific customers",
+   "url": "https://web.archive.org/web/20260709133707/https://developers.openai.com/api/docs/guides/your-data"
+  },
+  "new": {
+   "quote": "we reserve the right to make models ineligible for Zero Data Retention or Modified Abuse Monitoring for specific customers if reasonably necessary to investigate or prevent severe risk activity, as notified in advance to the impacted customers in writing.",
+   "url": "https://developers.openai.com/api/docs/guides/your-data"
+  },
+  "checked": "2026-12-28"
+ }
+]

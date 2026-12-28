@@ -4,9 +4,30 @@ What 89 AI vendors do with the data you send them: training, retention, zero dat
 
 - [Model APIs, vector stores and tracing tools](#apis) (69)
 - [AI apps people use at work](#apps) (20), split by plan: ChatGPT, Claude, Copilot, Cursor and others
+- [What changed lately](#changes): old and new wording, with dates
 - [`data/vendors.json`](data/vendors.json) has all of it with quotes and source links, including HIPAA/BAA and certifications
 
 The table is the short version. The vendor name opens the full page, with the exceptions. Terms change, so open the source before you rely on a row.
+
+<a id="changes"></a>
+## What changed lately
+
+Vendors edit these pages all the time, and you rarely hear about it. When we notice a change that matters, it goes here with the old and the new page. The exact sentences are in [`data/changes.json`](data/changes.json).
+
+| When | Vendor | What changed | Pages |
+|---|---|---|---|
+| From January 31, 2027 (notice added between November 17 and December 22, 2026) | [Deepgram](https://diasso.dev/providers/deepgram.html) | The default endpoint can leave the US. Traffic that must stay there needs api.us.deepgram.com. | [new](https://developers.deepgram.com/trust-security/your-data) |
+| December 7, 2026 | [Zoom](https://diasso.dev/providers/zoom-ai-companion.html) | The no-training promise got an exception for customers who agree to it. Zoom says that's for Virtual Agent and Contact Center data, not Meetings or Chat, and that you enroll at sign-up or renewal. | [old](https://web.archive.org/web/20261207110737/https://www.zoom.com/en/trust/terms/), [new](https://www.zoom.com/en/trust/terms/) |
+| November 19, 2026, changed again December 3 | [LangSmith](https://diasso.dev/providers/langsmith.html) | The terms were split. Enterprise kept the promise not to use customer data. Standard allows product improvement, and training if you opt in (from November 19 to December 3 it was opt-out). | [old](https://web.archive.org/web/20261113164532/https://www.langchain.com/terms-of-service), [new](https://www.langchain.com/standard-terms-of-service) |
+| November 18, 2026 | [Reducto](https://diasso.dev/providers/reducto.html) | The general right to have your content deleted was removed. Mistakes and older uploads can still be deleted. | [old](https://reducto.ai/legal/archive/terms/2026-11-06), [new](https://reducto.ai/terms) |
+| Between October 31 and November 12, 2026 | [OpenRouter](https://diasso.dev/providers/openrouter.html) | Zero data retention got a new definition. It used to mean nothing is stored, now it means no routine storage, with an exception for child abuse material. | [old](https://web.archive.org/web/20261031153928/https://openrouter.ai/docs/guides/features/zdr), [new](https://openrouter.ai/docs/guides/features/zdr) |
+| November 6, 2026 | [Reducto](https://diasso.dev/providers/reducto.html) | Uploads on the Free and Standard plans are used for training. The Growth plan rules it out. | [old](https://reducto.ai/legal/archive/terms/2026-04-17), [new](https://reducto.ai/legal/archive/terms/2026-11-06) |
+| Between October 3 and October 29, 2026 | [Perplexity API](https://diasso.dev/providers/perplexity.html) | Zero data retention needs a written agreement. The Embeddings API still has it by default. | [old](https://web.archive.org/web/20261003190200/https://docs.perplexity.ai/docs/resources/privacy-security), [new](https://docs.perplexity.ai/docs/resources/privacy-security) |
+| October 26, 2026 | [Gemini API](https://diasso.dev/providers/gemini-api.html) | Request logs are on by default for new paid projects, kept 55 days unless you pick a shorter time. | [old](https://web.archive.org/web/20261023084507/https://ai.google.dev/gemini-api/docs/logs-policy), [new](https://ai.google.dev/gemini-api/docs/logs-policy) |
+| Between August 26 and September 2, 2026 | [Mistral API](https://diasso.dev/providers/mistral.html) | The line that pay-as-you-go data is not used for training was replaced by a right to opt out. Mistral does not say if the switch starts on or off. | [old](https://web.archive.org/web/20260826062353/https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models), [new](https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models) |
+| July 10, 2026 | [OpenAI API](https://diasso.dev/providers/openai.html) | OpenAI can withdraw zero data retention from a customer for any model, with written notice. Before, it named GPT-5.5, GPT-5.5 Pro and future models. | [old](https://web.archive.org/web/20260709133707/https://developers.openai.com/api/docs/guides/your-data), [new](https://developers.openai.com/api/docs/guides/your-data) |
+
+Did we miss one? [Open an issue](https://github.com/diasso-dev/ai-vendor-data-policies/issues/new?template=fix-a-row.yml) with the link. You can click Watch at the top of this repo if you want to hear about new rows.
 
 <a id="apis"></a>
 ## Model APIs, vector stores and tracing tools
