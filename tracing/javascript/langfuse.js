@@ -1,0 +1,2 @@
+const {B,OFF,call,KW}=require('./common.js');
+(async()=>{const {NodeSDK}=require('@opentelemetry/sdk-node');const {LangfuseSpanProcessor}=require('@langfuse/otel');const p=new LangfuseSpanProcessor({publicKey:'pk',secretKey:'sk',baseUrl:B,...(OFF?{mask:()=>'x'}:{})});const s=new NodeSDK({spanProcessors:[p]});s.start();const {observeOpenAI}=require('@langfuse/openai');const OpenAI=require('openai');await call(observeOpenAI(new OpenAI(KW)));await p.forceFlush();await s.shutdown();})();

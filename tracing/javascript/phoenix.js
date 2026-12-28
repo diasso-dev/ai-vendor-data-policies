@@ -1,0 +1,2 @@
+const {B,OFF,call,KW}=require('./common.js');
+(async()=>{const {NodeSDK}=require('@opentelemetry/sdk-node');const {OTLPTraceExporter}=require('@opentelemetry/exporter-trace-otlp-proto');const {OpenAIInstrumentation}=require('@arizeai/openinference-instrumentation-openai');const i=new OpenAIInstrumentation();const s=new NodeSDK({traceExporter:new OTLPTraceExporter({url:B+'/v1/traces'}),instrumentations:[i]});s.start();const O=require('openai');i.manuallyInstrument(O.OpenAI||O);await call(new (O.OpenAI||O)(KW));await s.shutdown();})();

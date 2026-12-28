@@ -5,6 +5,7 @@ What 89 AI vendors do with the data you send them: training, retention, zero dat
 - [Model APIs, vector stores and tracing tools](#apis) (69)
 - [AI apps people use at work](#apps) (20), split by plan: ChatGPT, Claude, Copilot, Cursor and others
 - [What changed lately](#changes): old and new wording, with dates
+- [Tracing tools](#tracing) that send your prompt by default, tested
 - [`data/vendors.json`](data/vendors.json) has all of it with quotes and source links, including HIPAA/BAA and certifications
 
 The table is the short version. The vendor name opens the full page, with the exceptions. Terms change, so open the source before you rely on a row.
@@ -36,6 +37,11 @@ Vendors edit these pages all the time, and you rarely hear about it. When we not
 | July 1, 2026 | [Parallel](https://diasso.dev/providers/parallel.html) | Parallel used to promise it would not train on your inputs and outputs. Now it can. The exceptions are Enterprise plans with zero data retention and Search calls to the EU endpoint. | [old](https://web.archive.org/web/20260623143424/https://parallel.ai/customer-terms), [new](https://parallel.ai/customer-terms) |
 
 Did we miss one? [Open an issue](https://github.com/diasso-dev/ai-vendor-data-policies/issues/new?template=fix-a-row.yml) with the link. You can click Watch at the top of this repo if you want to hear about new rows, or follow the [page](https://diasso.dev/providers/changes.html) by [RSS](https://diasso.dev/providers/changes.xml).
+
+<a id="tracing"></a>
+## Tracing tools: do they send your prompt?
+
+We ran 10 of them to see. In Python 9 send the full prompt until you change a setting. In JavaScript it was all 8 we tried. The test is in [`tracing/`](tracing/) with the results, so you can run it too.
 
 <a id="apis"></a>
 ## Model APIs, vector stores and tracing tools
@@ -168,4 +174,4 @@ The [good first issues](https://github.com/diasso-dev/ai-vendor-data-policies/la
 
 ## License
 
-The text and data are [CC BY 4.0](LICENSE). Quotes belong to the vendors. This isn't legal advice, and no vendor here sponsors or endorses it. Maintained by [Diasso](https://diasso.dev).
+The text and data are [CC BY 4.0](LICENSE). The code in `tracing/` is MIT. Quotes belong to the vendors. This isn't legal advice, and no vendor here sponsors or endorses it. Maintained by [Diasso](https://diasso.dev).
