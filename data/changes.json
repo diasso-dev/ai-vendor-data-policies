@@ -13,6 +13,22 @@
   "checked": "2026-12-28"
  },
  {
+  "id": "cloudflare-workers-ai",
+  "vendor": "Cloudflare Workers AI",
+  "date": "2026-12-14",
+  "when": "December 14, 2026",
+  "what": "The contract lost its own line about not training on your content. Now that promise is only in the docs, and Cloudflare can edit those. It still says it does not train on Workers AI data.",
+  "old": {
+   "quote": "Unless otherwise agreed, Cloudflare does not use any Customer Content to train generative AI tools.",
+   "url": "https://web.archive.org/web/20261208010532/https://www.cloudflare.com/service-specific-terms-developer-platform/"
+  },
+  "new": {
+   "quote": "Processing and retention of Inputs and Outputs associated with Workers AI is described in the Workers AI data usage documentation, which Cloudflare may update from time to time.",
+   "url": "https://www.cloudflare.com/service-specific-terms-developer-platform/"
+  },
+  "checked": "2026-12-28"
+ },
+ {
   "id": "zoom-ai-companion",
   "vendor": "Zoom",
   "date": "2026-12-07",
@@ -41,6 +57,22 @@
   "new": {
    "quote": "The Company retains Business User Data in API inputs and outputs only to the extent necessary to provide the API Services, detect, prevent, or address abuse, fraud, security incidents",
    "url": "https://docs.z.ai/legal-agreement/privacy-policy"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "venice",
+  "vendor": "Venice.ai",
+  "date": "2026-11-26",
+  "when": "November 26, 2026",
+  "what": "Zero data retention used to cover all the model providers behind Venice. Now it is just for models marked Private. If a model is marked Anonymized, its provider can keep what you send.",
+  "old": {
+   "quote": "We operate a zero data retention policy with our model providers in which our model providers are prohibited from storing, retaining, or using any of your Prompts or Outputs",
+   "url": "https://web.archive.org/web/20261120161543/https://venice.ai/legal/privacy-policy"
+  },
+  "new": {
+   "quote": "Models marked as Anonymized are processed by third-party model providers under their own policies, and those providers may store, retain, or use your Prompts or Outputs.",
+   "url": "https://venice.ai/legal/privacy-policy"
   },
   "checked": "2026-12-28"
  },
@@ -141,6 +173,22 @@
   "checked": "2026-12-28"
  },
  {
+  "id": "aws-bedrock",
+  "vendor": "Amazon Bedrock",
+  "date": "2026-10-19",
+  "when": "Between October 2 and October 19, 2026, Claude Opus 5.6 added in December",
+  "what": "AWS took out the line that said Bedrock does not store inputs or outputs by default. There were already exceptions for some models, and that list got longer. Claude Opus 5.6 is on it now. AWS keeps all of its traffic for up to 30 days, unless they approved your account for zero data retention.",
+  "old": {
+   "quote": "This means that by default, Amazon Bedrock does not store model inputs or outputs.",
+   "url": "https://web.archive.org/web/20261002061745/https://docs.aws.amazon.com/bedrock/latest/userguide/abuse-detection.html"
+  },
+  "new": {
+   "quote": "Amazon Bedrock retains all traffic, except from accounts approved for zero data retention (ZDR), for up to 30 days",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/abuse-detection.html"
+  },
+  "checked": "2026-12-28"
+ },
+ {
   "id": "unstructured",
   "vendor": "Unstructured",
   "date": "2026-09-23",
@@ -153,6 +201,38 @@
   "new": {
    "quote": "for purposes of developing, training, improving, testing, and operating Unstructured's machine learning models",
    "url": "https://unstructured.io/platform-terms-of-service"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "replit",
+  "vendor": "Replit Pro",
+  "date": "2026-09-15",
+  "when": "Between August 17 and September 15, 2026",
+  "what": "Pro has its own agreement now, and it lets Replit train on your content. You can turn that off in settings. The older agreement for commercial users ruled training out, but it did not name the Pro plan. Enterprise has kept that promise.",
+  "old": {
+   "quote": "Replit will not use Customer Content to develop or improve Replit's products or services, train machine learning models, or create derivative works",
+   "url": "https://web.archive.org/web/20260817201603/https://replit.com/commercial-agreement"
+  },
+  "new": {
+   "quote": "Replit may also use Customer Content to develop, train, and improve its models and AI Features.",
+   "url": "https://replit.com/pro-agreement"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "lovable",
+  "vendor": "Lovable",
+  "date": "2026-09-09",
+  "when": "September 9, 2026",
+  "what": "Lovable can train on Free and Pro data unless you opt out in settings. The security page used to say it did not do that, though the docs already allowed some of it. Lovable says it does not use Business and Enterprise data.",
+  "old": {
+   "quote": "We do not use customer prompts, code, or workspace data to train Lovable models.",
+   "url": "https://web.archive.org/web/20260729130935/https://lovable.dev/security"
+  },
+  "new": {
+   "quote": "customer data from Free and Pro plans may be used to train, develop, and improve Lovable's AI models and AI-powered features",
+   "url": "https://docs.lovable.dev/features/business/data-opt-out"
   },
   "checked": "2026-12-28"
  },
