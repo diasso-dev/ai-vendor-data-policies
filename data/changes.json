@@ -29,6 +29,22 @@
   "checked": "2026-12-28"
  },
  {
+  "id": "zhipu",
+  "vendor": "Z.ai",
+  "date": "2026-12-07",
+  "when": "Between December 2 and December 7, 2026",
+  "what": "The API data addendum used to say your prompts and outputs were not saved. Now it says Z.ai can keep them, for things like abuse checks and support requests.",
+  "old": {
+   "quote": "The Company do not store any of the content the Customer or its End Users provide or generate while using our Services.",
+   "url": "https://web.archive.org/web/20261202082647/https://docs.z.ai/legal-agreement/privacy-policy"
+  },
+  "new": {
+   "quote": "The Company retains Business User Data in API inputs and outputs only to the extent necessary to provide the API Services, detect, prevent, or address abuse, fraud, security incidents",
+   "url": "https://docs.z.ai/legal-agreement/privacy-policy"
+  },
+  "checked": "2026-12-28"
+ },
+ {
   "id": "langsmith",
   "vendor": "LangSmith",
   "date": "2026-11-19",
@@ -125,6 +141,22 @@
   "checked": "2026-12-28"
  },
  {
+  "id": "unstructured",
+  "vendor": "Unstructured",
+  "date": "2026-09-23",
+  "when": "September 23, 2026",
+  "what": "Unstructured can now train its models on your documents if you signed up online. It used to say it would not do that on paid plans. Data from Google APIs is left out, and so are customers who signed a Subscription Agreement.",
+  "old": {
+   "quote": "and does not use your Input or Output to develop and improve services or offerings.",
+   "url": "https://web.archive.org/web/20260422111033/https://unstructured.io/terms-and-conditions"
+  },
+  "new": {
+   "quote": "for purposes of developing, training, improving, testing, and operating Unstructured's machine learning models",
+   "url": "https://unstructured.io/platform-terms-of-service"
+  },
+  "checked": "2026-12-28"
+ },
+ {
   "id": "mistral",
   "vendor": "Mistral API",
   "date": "2026-09-02",
@@ -153,6 +185,22 @@
   "new": {
    "quote": "we reserve the right to make models ineligible for Zero Data Retention or Modified Abuse Monitoring for specific customers if reasonably necessary to investigate or prevent severe risk activity, as notified in advance to the impacted customers in writing.",
    "url": "https://developers.openai.com/api/docs/guides/your-data"
+  },
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "parallel",
+  "vendor": "Parallel",
+  "date": "2026-07-01",
+  "when": "July 1, 2026",
+  "what": "Parallel used to promise it would not train on your inputs and outputs. Now it can. The exceptions are Enterprise plans with zero data retention and Search calls to the EU endpoint.",
+  "old": {
+   "quote": "Parallel will not use any Customer IP to train any machine learning or other artificial intelligence models.",
+   "url": "https://web.archive.org/web/20260623143424/https://parallel.ai/customer-terms"
+  },
+  "new": {
+   "quote": "Parallel may use Customer IP to train and improve the machine learning and other artificial intelligence models used to provide the Services.",
+   "url": "https://parallel.ai/customer-terms"
   },
   "checked": "2026-12-28"
  }
