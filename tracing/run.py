@@ -12,7 +12,8 @@ import server
 
 HERE = pathlib.Path(__file__).resolve().parent
 OTEL = "@opentelemetry/sdk-node @opentelemetry/api @opentelemetry/core @opentelemetry/sdk-trace-base @opentelemetry/exporter-trace-otlp-proto @opentelemetry/exporter-trace-otlp-http"
-HIDE = lambda p: {f"{p}_HIDE_INPUTS": "true", f"{p}_HIDE_OUTPUTS": "true"}
+TRUE = os.environ.get("TRUE", "true")  # TRUE=True or TRUE=1 to see which spellings a tool takes
+HIDE = lambda p: {f"{p}_HIDE_INPUTS": TRUE, f"{p}_HIDE_OUTPUTS": TRUE}
 # name: (packages, environment for the "off" run). Tools without an entry there are switched off in their script (OFF=1).
 TOOLS = {
     "python/langfuse": ("langfuse", {}),

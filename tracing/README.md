@@ -5,6 +5,7 @@
 ```sh
 uv run run.py                  # all of them, needs uv and node
 uv run run.py python/langfuse  # just one
+TRUE=1 uv run run.py python/langsmith  # try another value for the setting
 ```
 
 Results from December 28, 2026:
@@ -31,6 +32,8 @@ Results from December 28, 2026:
 | javascript/traceloop | `@traceloop/node-server-sdk` 0.27.0 | sent | not sent |
 
 What each setting is called, and what to write in a security questionnaire: [the guide](https://diasso.dev/guides/llm-tracing-tools-store-prompts.html).
+
+Watch how you write the value. I set `LANGSMITH_HIDE_INPUTS` to `True` and then to `1`, and the prompt was still sent. LangSmith only takes `true` in small letters.
 
 If a tool crashes or sends nothing at all, you get FAILED and not "not sent". I got that wrong the first time.
 
