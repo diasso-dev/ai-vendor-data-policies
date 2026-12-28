@@ -5117,6 +5117,158 @@
   ]
  },
  {
+  "id": "hume",
+  "kind": "api",
+  "name": "Hume AI (voice and emotion APIs)",
+  "company": "Hume AI, Inc.",
+  "checked": "2026-12-28",
+  "page": "https://diasso.dev/providers/hume.html",
+  "summary": {
+   "training": "Yes by default; opt-out by email",
+   "retention": "No fixed period",
+   "zero_data_retention": "Yes; how to get it isn't published",
+   "region": "United States"
+  },
+  "facts": [
+   {
+    "topic": "Training on API data",
+    "text": "Yes by default. The Terms give Hume a license to use your data “to train, retrain, tune, validate, modify, update, or otherwise improve the Service used by Customer”. You can opt out of that. If you signed a data processing agreement with Hume, it needs your yes first. The same goes for data from Europe (EEA, UK or Switzerland). The API Data Usage Policy still says “Hume AI does not use customer-submitted data for training its own models or improving service offerings.” That page is from July 2023. In August 2026 the docs said the same about the API, though for the EVI voice API they said anonymized data was used by default.",
+    "sources": [
+     {
+      "title": "Hume AI: Terms of Service",
+      "url": "https://www.hume.ai/terms-of-use"
+     },
+     {
+      "title": "Hume AI: Privacy Policy",
+      "url": "https://www.hume.ai/privacy-policy"
+     },
+     {
+      "title": "Hume AI: API Data Usage Policy (July 21, 2023)",
+      "url": "https://www.hume.ai/api-data-usage-policy"
+     },
+     {
+      "title": "Hume docs: Privacy, copy of August 9, 2026 (Internet Archive)",
+      "url": "https://web.archive.org/web/20260809193238/https://dev.hume.ai/docs/resources/privacy"
+     }
+    ]
+   },
+   {
+    "topic": "Default retention",
+    "text": "Hume doesn't give a number of days. This is what the Terms say: “Hume AI will retain Customer Data only for as long as necessary to provide the Service and for the purposes described in Section 7.3”, and training is one of those purposes. When your contract ends, Hume has 90 days to delete it. Biometric data of US residents is kept for two years at most, counted from the last contact with Hume. The Audio Decisions docs also talk about a “retention window” for old runs. We could not find how long that is, so ask.",
+    "sources": [
+     {
+      "title": "Hume AI: Terms of Service",
+      "url": "https://www.hume.ai/terms-of-use"
+     },
+     {
+      "title": "Hume AI: Privacy Policy",
+      "url": "https://www.hume.ai/privacy-policy"
+     },
+     {
+      "title": "Hume docs: Audio Decisions runs",
+      "url": "https://dev.hume.ai/audio-decisions/docs/runs"
+     }
+    ]
+   },
+   {
+    "topic": "Zero data retention",
+    "text": "Yes. The docs say an organization with zero data retention “keeps nothing a run was sent or answered.” It also keeps your data out of training, says the Privacy Policy. That sentence is in the Audio Decisions docs, so ask about the other APIs.",
+    "sources": [
+     {
+      "title": "Hume docs: Audio Decisions runs",
+      "url": "https://dev.hume.ai/audio-decisions/docs/runs"
+     },
+     {
+      "title": "Hume AI: Privacy Policy",
+      "url": "https://www.hume.ai/privacy-policy"
+     }
+    ]
+   },
+   {
+    "topic": "How to get it",
+    "text": "To stop training, email assist@hume.ai. Hume then deletes the data it stored and leaves it out of future training. We did not find how to turn on zero data retention in the current docs. The old docs had a switch for it in the profile page, but just for the EVI API.",
+    "sources": [
+     {
+      "title": "Hume AI: Terms of Service",
+      "url": "https://www.hume.ai/terms-of-use"
+     },
+     {
+      "title": "Hume docs: Privacy, copy of August 9, 2026 (Internet Archive)",
+      "url": "https://web.archive.org/web/20260809193238/https://dev.hume.ai/docs/resources/privacy"
+     }
+    ]
+   },
+   {
+    "topic": "Where data is processed",
+    "text": "In the United States. The Privacy Policy: “Our Services are hosted in the United States”. It adds that data may also go from there to other countries. We found no EU option.",
+    "sources": [
+     {
+      "title": "Hume AI: Privacy Policy",
+      "url": "https://www.hume.ai/privacy-policy"
+     }
+    ]
+   },
+   {
+    "topic": "Subprocessor list",
+    "text": "It's on the Trust Center and anyone can read it. There were seven on 2026-12-28. Your data is hosted on Google Cloud, and Modal runs the models. The rest is for things like logs and the website.",
+    "sources": [
+     {
+      "title": "Hume AI Trust Center: Subprocessors",
+      "url": "https://trust.hume.ai/subprocessors"
+     }
+    ]
+   },
+   {
+    "topic": "DPA",
+    "text": "There is one, but we did not find a public copy. It matters more than usual here: with a signed DPA, Hume can't train on your data unless you allow it in writing.",
+    "sources": [
+     {
+      "title": "Hume AI: Terms of Service",
+      "url": "https://www.hume.ai/terms-of-use"
+     },
+     {
+      "title": "Hume AI: Privacy Policy",
+      "url": "https://www.hume.ai/privacy-policy"
+     }
+    ]
+   },
+   {
+    "topic": "HIPAA and BAA",
+    "text": "The Trust Center lists HIPAA. The Terms don't let you send “Prohibited Data” unless an order or a BAA allows it, so get the BAA first.",
+    "sources": [
+     {
+      "title": "Hume AI Trust Center",
+      "url": "https://trust.hume.ai/"
+     },
+     {
+      "title": "Hume AI: Terms of Service",
+      "url": "https://www.hume.ai/terms-of-use"
+     }
+    ]
+   },
+   {
+    "topic": "Security certifications",
+    "text": "SOC 2 Type 2. You can ask for the 2025 report on the Trust Center, and for a penetration test report.",
+    "sources": [
+     {
+      "title": "Hume AI Trust Center",
+      "url": "https://trust.hume.ai/"
+     },
+     {
+      "title": "Hume AI: Privacy Policy",
+      "url": "https://www.hume.ai/privacy-policy"
+     }
+    ]
+   }
+  ],
+  "not_published": [
+   "How long data is kept while your account is open.",
+   "How to turn on zero data retention.",
+   "A copy of the DPA you can read without asking.",
+   "Whether the 2023 API Data Usage Policy still counts."
+  ]
+ },
+ {
   "id": "jina-ai",
   "kind": "api",
   "name": "Jina AI APIs (Reader, Search, Embeddings, Reranker)",

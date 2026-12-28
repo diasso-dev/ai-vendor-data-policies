@@ -29,6 +29,22 @@
   "checked": "2026-12-28"
  },
  {
+  "id": "hume",
+  "vendor": "Hume AI",
+  "date": "2026-12-10",
+  "when": "December 10, 2026",
+  "what": "Hume's new terms let it train on what you send to its APIs, unless you opt out by email. Its docs used to say it did not do that. If you signed its DPA or the data is from Europe, it has to ask you first.",
+  "old": {
+   "quote": "Hume AI will not use data submitted by customers via our API to train or improve our models.",
+   "url": "https://web.archive.org/web/20260809193238/https://dev.hume.ai/docs/resources/privacy"
+  },
+  "new": {
+   "quote": "to train, retrain, tune, validate, modify, update, or otherwise improve the Service used by Customer",
+   "url": "https://www.hume.ai/terms-of-use"
+  },
+  "checked": "2026-12-28"
+ },
+ {
   "id": "zoom-ai-companion",
   "vendor": "Zoom",
   "date": "2026-12-07",

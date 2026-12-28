@@ -1,8 +1,8 @@
 # AI vendor data policies
 
-What 90 AI vendors do with the data you send them: training, retention, zero data retention, location and DPA. Each fact comes from the vendor's own page, with a link and the date we read it.
+What 91 AI vendors do with the data you send them: training, retention, zero data retention, location and DPA. Each fact comes from the vendor's own page, with a link and the date we read it.
 
-- [Model APIs, vector stores and tracing tools](#apis) (70)
+- [Model APIs, vector stores and tracing tools](#apis) (71)
 - [AI apps people use at work](#apps) (20), split by plan: ChatGPT, Claude, Copilot, Cursor and others
 - [What changed lately](#changes): old and new wording, with dates
 - [Tracing tools](#tracing) that send your prompt by default, tested
@@ -19,6 +19,7 @@ Vendors edit these pages all the time, and you rarely hear about it. When we not
 |---|---|---|---|
 | From January 31, 2027 (notice added between November 17 and December 22, 2026) | [Deepgram](https://diasso.dev/providers/deepgram.html) | The default endpoint can leave the US. Traffic that must stay there needs api.us.deepgram.com. | [new](https://developers.deepgram.com/trust-security/your-data) |
 | December 14, 2026 | [Cloudflare Workers AI](https://diasso.dev/providers/cloudflare-workers-ai.html) | The contract lost its own line about not training on your content. Now that promise is only in the docs, and Cloudflare can edit those. It still says it does not train on Workers AI data. | [old](https://web.archive.org/web/20261208010532/https://www.cloudflare.com/service-specific-terms-developer-platform/), [new](https://www.cloudflare.com/service-specific-terms-developer-platform/) |
+| December 10, 2026 | [Hume AI](https://diasso.dev/providers/hume.html) | Hume's new terms let it train on what you send to its APIs, unless you opt out by email. Its docs used to say it did not do that. If you signed its DPA or the data is from Europe, it has to ask you first. | [old](https://web.archive.org/web/20260809193238/https://dev.hume.ai/docs/resources/privacy), [new](https://www.hume.ai/terms-of-use) |
 | December 7, 2026 | [Zoom](https://diasso.dev/providers/zoom-ai-companion.html) | The no-training promise got an exception for customers who agree to it. Zoom says that's for Virtual Agent and Contact Center data, not Meetings or Chat, and that you enroll at sign-up or renewal. | [old](https://web.archive.org/web/20261207110737/https://www.zoom.com/en/trust/terms/), [new](https://www.zoom.com/en/trust/terms/) |
 | Between December 2 and December 7, 2026 | [Z.ai](https://diasso.dev/providers/zhipu.html) | The API data addendum used to say your prompts and outputs were not saved. Now it says Z.ai can keep them, for things like abuse checks and support requests. | [old](https://web.archive.org/web/20261202082647/https://docs.z.ai/legal-agreement/privacy-policy), [new](https://docs.z.ai/legal-agreement/privacy-policy) |
 | November 26, 2026 | [Venice.ai](https://diasso.dev/providers/venice.html) | Zero data retention used to cover all the model providers behind Venice. Now it is just for models marked Private. If a model is marked Anonymized, its provider can keep what you send. | [old](https://web.archive.org/web/20261120161543/https://venice.ai/legal/privacy-policy), [new](https://venice.ai/legal/privacy-policy) |
@@ -80,6 +81,7 @@ We ran 10 of them to see. In Python 9 send the full prompt until you change a se
 | [Groq](https://diasso.dev/providers/groq.html) | No | Not kept by default; logs up to 30 days | Yes, any customer, self-serve | US storage; regional endpoints for enterprise | [source](https://console.groq.com/docs/legal/customer-data-processing-addendum) | 2026-12-26 |
 | [Helicone](https://diasso.dev/providers/helicone.html) | Not published | By plan: 7 days to forever | No program; Omit Logs headers | US or EU region | [source](https://www.helicone.ai/pricing) | 2026-12-27 |
 | [Hugging Face](https://diasso.dev/providers/hugging-face.html) | No (Hugging Face); provider policy applies | Bodies not stored; logs up to 30 days | Provider-dependent; unlisted OpenRouter ones ZDR | US company; provider sets the region | [source](https://huggingface.co/docs/hub/security) | 2026-12-26 |
+| [Hume AI](https://diasso.dev/providers/hume.html) | Yes by default; opt-out by email | No fixed period | Yes; how to get it isn't published | United States | [source](https://www.hume.ai/terms-of-use) | 2026-12-28 |
 | [Jina AI](https://diasso.dev/providers/jina-ai.html) | No, per Jina's terms and FAQ | No days published; Reader caches repeat URLs for 5 minutes | No program; DNT header on Reader | US (Google Cloud); Reader and Search also Belgium, EU endpoints | [source](https://jina.ai/legal/) | 2026-12-26 |
 | [Langfuse](https://diasso.dev/providers/langfuse.html) | No | Until you delete it or set a policy | Not offered; mask in the SDK, or self-host | US, EU, Japan or HIPAA region (AWS) | [source](https://clickhouse.com/legal/agreements/data-processing-addendum) | 2026-12-27 |
 | [LangSmith](https://diasso.dev/providers/langsmith.html) | Only if you opt in (Standard Terms); no on Enterprise | 14 days base, 180 days extended | Not offered; hide inputs and outputs | One of 5 regions on GCP, AWS or Azure | [source](https://www.langchain.com/standard-dpa) | 2026-12-27 |
