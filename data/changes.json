@@ -253,6 +253,22 @@
   "checked": "2026-12-28"
  },
  {
+  "id": "sarvam",
+  "vendor": "Sarvam",
+  "date": "2026-07-29",
+  "when": "July 29, 2026",
+  "what": "Sarvam now trains on what you send unless you opt out. Before, you had to opt in. Content it processes for enterprise accounts is left out.",
+  "old": {
+   "quote": "We do NOT use Your Content to train AI models unless you explicitly opt-in.",
+   "url": "https://web.archive.org/web/20260721023822/https://www.sarvam.ai/privacy-policy"
+  },
+  "new": {
+   "quote": "to train, fine-tune, and/ or improve our AI models unless you explicitly opt-out through your account settings",
+   "url": "https://www.sarvam.ai/privacy-policy"
+  },
+  "checked": "2026-12-28"
+ },
+ {
   "id": "openai",
   "vendor": "OpenAI API",
   "date": "2026-07-10",

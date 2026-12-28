@@ -9084,6 +9084,148 @@
   ]
  },
  {
+  "id": "sarvam",
+  "kind": "api",
+  "name": "Sarvam AI (speech, translation and language models)",
+  "company": "Axonwise Private Limited",
+  "checked": "2026-12-28",
+  "page": "https://diasso.dev/providers/sarvam.html",
+  "summary": {
+   "training": "Yes by default on self-serve; opt-out",
+   "retention": "Until you set a period (docs); 30 days (privacy policy)",
+   "zero_data_retention": "Yes for Model APIs, a workspace setting",
+   "region": "India for Indian customers; others not published"
+  },
+  "facts": [
+   {
+    "topic": "Training on API data",
+    "text": "Self-serve accounts: yes by default, with an opt-out. The Privacy Policy (July 29, 2026): “We use Your content (including inputs, uploads, prompts, or generated outputs) to train, fine-tune, and/ or improve our AI models unless you explicitly opt-out through your account settings or by writing to privacy@sarvam.ai.” The heading above that sentence reads “Default Policy: Opt-In”, so the page doesn't agree with itself. The policy does not cover “content that we process on behalf of customers of our business offerings, such as our enterprise accounts”. The Trust Center is stricter: “we do not use one customer's data to train or fine-tune models for any other customer. Ever.” Until May 2026 the policy asked you to opt in first.",
+    "sources": [
+     {
+      "title": "Sarvam AI: Privacy Policy",
+      "url": "https://www.sarvam.ai/privacy-policy"
+     },
+     {
+      "title": "Sarvam Trust Center",
+      "url": "https://www.sarvam.ai/trust-center"
+     },
+     {
+      "title": "Sarvam AI: Privacy Policy, May 22, 2026 version (Internet Archive)",
+      "url": "https://web.archive.org/web/20260721023822/https://www.sarvam.ai/privacy-policy"
+     }
+    ]
+   },
+   {
+    "topic": "Default retention",
+    "text": "The two pages give different answers. The docs: “Until an Owner sets a retention period, your workspace’s data is retained indefinitely.” The Privacy Policy lists inputs and outputs as “User-configurable (default: 30 days after last access)”. Document AI has its own default of 45 days. A new period only applies to data created after you set it.",
+    "sources": [
+     {
+      "title": "Sarvam docs: Data retention",
+      "url": "https://docs.sarvam.ai/api/platform/data-retention"
+     },
+     {
+      "title": "Sarvam AI: Privacy Policy",
+      "url": "https://www.sarvam.ai/privacy-policy"
+     },
+     {
+      "title": "Sarvam docs: Document AI data retention and compliance",
+      "url": "https://docs.sarvam.ai/doc-ai/resources/data-retention"
+     }
+    ]
+   },
+   {
+    "topic": "Zero data retention",
+    "text": "Yes for the Model APIs: the “No retention” setting, 0 days. Voice Agents can't use it yet. For Document AI it is part of an enterprise contract.",
+    "sources": [
+     {
+      "title": "Sarvam docs: Data retention",
+      "url": "https://docs.sarvam.ai/api/platform/data-retention"
+     },
+     {
+      "title": "Sarvam docs: Document AI data retention and compliance",
+      "url": "https://docs.sarvam.ai/doc-ai/resources/data-retention"
+     }
+    ]
+   },
+   {
+    "topic": "How to get it",
+    "text": "You do it yourself. An Owner goes to Settings, then Workspace, then Data policy and picks a period. Just the Model APIs and Voice Agents can have one of their own. For Document AI you have to write to support@sarvam.ai.",
+    "sources": [
+     {
+      "title": "Sarvam docs: Data retention",
+      "url": "https://docs.sarvam.ai/api/platform/data-retention"
+     },
+     {
+      "title": "Sarvam docs: Document AI data retention and compliance",
+      "url": "https://docs.sarvam.ai/doc-ai/resources/data-retention"
+     }
+    ]
+   },
+   {
+    "topic": "Where data is processed",
+    "text": "In India for Indian customers. The Trust Center names Microsoft Azure's Central India region, and GPU infrastructure run by Yotta and NxtGen for LLM inference. The Privacy Policy still allows transfers abroad, to the United States for “Cloud infrastructure (AWS, GCP, Azure), analytics providers” and to the European Union. For customers outside India: not published.",
+    "sources": [
+     {
+      "title": "Sarvam Trust Center",
+      "url": "https://www.sarvam.ai/trust-center"
+     },
+     {
+      "title": "Sarvam AI: Privacy Policy",
+      "url": "https://www.sarvam.ai/privacy-policy"
+     }
+    ]
+   },
+   {
+    "topic": "Subprocessor list",
+    "text": "We looked for a list and did not find one, just the hosts. The Trust Center says it runs on Azure, with GPUs from Yotta and NxtGen. So ask them for the rest.",
+    "sources": [
+     {
+      "title": "Sarvam Trust Center",
+      "url": "https://www.sarvam.ai/trust-center"
+     },
+     {
+      "title": "Sarvam AI: Privacy Policy",
+      "url": "https://www.sarvam.ai/privacy-policy"
+     }
+    ]
+   },
+   {
+    "topic": "DPA",
+    "text": "Yes, but it isn't public. You ask for it on the Trust Center. The Terms say it's part of your agreement, and it applies when Sarvam handles personal data for you. Then you are the controller and Sarvam is the processor.",
+    "sources": [
+     {
+      "title": "Sarvam Trust Center",
+      "url": "https://www.sarvam.ai/trust-center"
+     },
+     {
+      "title": "Sarvam AI: Terms of Service",
+      "url": "https://www.sarvam.ai/terms-of-service"
+     }
+    ]
+   },
+   {
+    "topic": "Security certifications",
+    "text": "The Trust Center lists ISO 27001:2022 as certified and a SOC 2 Type II report as available. ISO 42001 is in progress. India's DPDP Act is also marked “In progress” there, while the Document AI docs say Sarvam is compliant with it.",
+    "sources": [
+     {
+      "title": "Sarvam Trust Center",
+      "url": "https://www.sarvam.ai/trust-center"
+     },
+     {
+      "title": "Sarvam docs: Document AI data retention and compliance",
+      "url": "https://docs.sarvam.ai/doc-ai/resources/data-retention"
+     }
+    ]
+   }
+  ],
+  "not_published": [
+   "A subprocessor list.",
+   "A copy of the DPA you can read without asking.",
+   "Where data of customers outside India is stored.",
+   "Whether a pay-as-you-go API account counts as a business offering that the training clause leaves out."
+  ]
+ },
+ {
   "id": "serpapi",
   "kind": "api",
   "name": "SerpApi (search engine results API)",
