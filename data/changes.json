@@ -13,6 +13,38 @@
   "checked": "2026-12-28"
  },
  {
+  "id": "firecrawl",
+  "vendor": "Firecrawl",
+  "date": "2026-12-29",
+  "when": "Between December 26 and 29, 2026",
+  "what": "The data processing agreement was just for Enterprise customers. Now you get one from the Standard plan up.",
+  "old": {
+   "quote": "Enterprise customers can sign a Data Processing Agreement and custom MSAs",
+   "url": "https://web.archive.org/web/20261224074815/https://www.firecrawl.dev/enterprise"
+  },
+  "new": {
+   "quote": "The Standard, Growth and Scale plans include our standard Data Processing Agreement",
+   "url": "https://docs.firecrawl.dev/security"
+  },
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "together-ai",
+  "vendor": "Together AI",
+  "date": "2026-12-29",
+  "when": "Between December 26 and 29, 2026",
+  "what": "Fine-tuning files used to stay until you deleted them. Now Together deletes them 90 days after you last used them. Keep your own copy.",
+  "old": {
+   "quote": "Fine-tuning files stay stored until you delete them.",
+   "url": "https://web.archive.org/web/20261224114601/https://docs.together.ai/docs/administration/zero-data-retention"
+  },
+  "new": {
+   "quote": "Fine-tuning and calibration files are deleted 90 days after they were last used",
+   "url": "https://docs.together.ai/docs/administration/zero-data-retention"
+  },
+  "checked": "2026-12-29"
+ },
+ {
   "id": "cloudflare-workers-ai",
   "vendor": "Cloudflare Workers AI",
   "date": "2026-12-14",

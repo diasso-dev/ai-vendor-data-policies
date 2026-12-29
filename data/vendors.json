@@ -4143,7 +4143,7 @@
    },
    {
     "topic": "DPA",
-    "text": "“Enterprise customers can sign a Data Processing Agreement and custom MSAs.” Contact help@firecrawl.dev or the Enterprise page. The DPA text is not published, and whether self-serve plans can get one is not stated.",
+    "text": "“The Standard, Growth and Scale plans include our standard Data Processing Agreement, with an EU version that carries the Standard Contractual Clauses.” Firecrawl countersigns it on request. Write to help@firecrawl.dev from the email you sign in with. Enterprise customers can also negotiate their own DPA terms. On December 26, 2026 the same page offered a DPA to Enterprise customers only. The Free and Hobby plans aren't named, and we didn't find the DPA text in public.",
     "sources": [
      {
       "title": "Firecrawl docs: Security overview, Contracts, DPA, and subprocessors",
@@ -4187,7 +4187,7 @@
   "not_published": [
    "Whether Firecrawl uses API requests or scraped content to train or improve models.",
    "How long cached pages, activity logs and request data are kept without ZDR.",
-   "The DPA text, and whether self-serve plans can get a DPA.",
+   "The DPA text, and whether the smaller plans can get one.",
    "An EU data residency option (Firecrawl says it does not offer one)."
   ]
  },
@@ -9865,7 +9865,7 @@
    },
    {
     "topic": "Default retention",
-    "text": "“New organizations start with zero data retention (ZDR) on, so Together doesn't store your prompts and model responses.” Request metadata (token counts, model ids, timestamps) is still kept. Batch files are kept 7 days; fine-tuning files until you delete them. How long prompts are kept if an admin turns prompt storage on is not published.",
+    "text": "“New organizations start with zero data retention (ZDR) on, so Together doesn't store your prompts and model responses.” Request metadata (token counts, model ids, timestamps) is still kept. Batch files are kept 7 days. For fine-tuning files the page now says they “are deleted 90 days after they were last used”. On December 26 it still said they stay until you delete them, so keep your own copy. How long prompts are kept if an admin turns prompt storage on is not published.",
     "sources": [
      {
       "title": "Together docs: Privacy settings",
